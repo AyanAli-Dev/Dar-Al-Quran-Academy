@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quran - Dar Al-Quran Academy</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
+.topbar{ background:#0d5c3f; color:white; padding:12px 0; position:relative; z-index:10; }
+.topbar a{ color:white; text-decoration:none; margin-right:18px; font-weight:bold; }
+.hero{ background:linear-gradient(135deg,#0d5c3f,#0a4a33,#12805a); color:white; padding:55px 0; text-align:center; position:relative; overflow:hidden; }
+.hero h1{ font-size:48px; font-weight:800; animation:fadeDown 1s ease; }
+.hero p{ animation:fadeUp 1.2s ease; }
+.smoke{ position:absolute; background:rgba(255,255,255,.12); border-radius:50%; filter:blur(18px); animation:smokeUp 8s infinite ease-in-out; }
+.smoke1{ width:90px; height:90px; left:15%; bottom:-20px; }
+.smoke2{ width:60px; height:60px; left:45%; bottom:-10px; animation-delay:2s; }
+.smoke3{ width:110px; height:110px; right:12%; bottom:-30px; animation-delay:4s; }
+.surah-card{ background:white; border-radius:12px; padding:15px; box-shadow:0 3px 10px rgba(0,0,0,.07); text-align:center; height:100%; animation:fadeUp .8s ease; transition:all .3s; cursor:pointer; }
+.surah-card:hover{ transform:translateY(-6px); box-shadow:0 12px 25px rgba(13,92,63,.25); }
+.surah-card.active{ background:#0d5c3f; color:white; }
+.surah-card.active h5{ color:white; }
+.surah-card h5{ color:#0d5c3f; font-weight:800; }
+.btn-green{ background:#0d5c3f; color:white; padding:8px 18px; border-radius:30px; text-decoration:none; font-weight:bold; display:inline-block; font-size:14px; transition:all .3s; border:none; cursor:pointer; }
+.btn-green:hover{ background:#c89b3c; color:white; transform:scale(1.05); }
+.footer{ background:#0d3a28; color:white; padding:20px 0; margin-top:40px; text-align:center; }
+.quran-frame{ width:100%; height:600px; border:none; border-radius:12px; background:white; }
+@keyframes fadeUp{ from{ opacity:0; transform:translateY(20px);} to{ opacity:1; transform:translateY(0);} }
+@keyframes fadeDown{ from{ opacity:0; transform:translateY(-20px);} to{ opacity:1; transform:translateY(0);} }
+@keyframes smokeUp{ 0%{ transform:translateY(0) scale(1); opacity:0;} 30%{ opacity:.8;} 100%{ transform:translateY(-220px) scale(1.8); opacity:0;} }
+</style>
+</head>
+<body>
+<div class="topbar"><div class="container">
+<a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="admission.html">Admission</a>
+</div></div>
+<div class="hero"><div class="container">
+<div class="smoke smoke1"></div><div class="smoke smoke2"></div><div class="smoke smoke3"></div>
+<h1>Quran Shareef</h1>
+<p>30 Paray - 114 Surah</p>
+<p style="color:#d4e8dd; margin-top:8px;">Tilawat, Tarjuma aur Tafseer ke liye</p>
+<p style="margin-top:15px; font-size:14px;">Neeche kisi bhi Surah pe click karein - Quran isi page pe khul jayega</p>
+</div></div>
+<div class="container py-4">
+<div class="row g-3">
+<div class="col-md-3"><div class="surah-card" onclick="openSurah(1,this)"><h5>1. Surah Fatiha</h5><p>7 Ayat - Makki</p><button class="btn-green">Parho</button></div></div>
+<div class="col-md-3"><div class="surah-card" onclick="openSurah(2,this)"><h5>2. Surah Baqarah</h5><p>286 Ayat - Madani</p><button class="btn-green">Parho</button></div></div>
+<div class="col-md-3"><div class="surah-card" onclick="openSurah(36,this)"><h5>36. Surah Yasin</h5><p>83 Ayat - Makki</p><button class="btn-green">Parho</button></div></div>
+<div class="col-md-3"><div class="surah-card" onclick="openSurah(67,this)"><h5>67. Surah Mulk</h5><p>30 Ayat - Makki</p><button class="btn-green">Parho</button></div></div>
+<div class="col-md-3"><div class="surah-card" onclick="openSurah(55,this)"><h5>55. Surah Rahman</h5><p>78 Ayat - Makki</p><button class="btn-green">Parho</button></div></div>
+<div class="col-md-3"><div class="surah-card" onclick="openSurah(78,this)"><h5>78. Surah Naba</h5><p>40 Ayat - Makki</p><button class="btn-green">Parho</button></div></div>
+<div class="col-md-3"><div class="surah-card" onclick="openSurah(112,this)"><h5>112. Surah Ikhlas</h5><p>4 Ayat - Makki</p><button class="btn-green">Parho</button></div></div>
+<div class="col-md-3"><div class="surah-card" onclick="openSurah(114,this)"><h5>114. Surah Naas</h5><p>6 Ayat - Makki</p><button class="btn-green">Parho</button></div></div>
+</div>
+
+<div id="reader" style="display:none;" class="mt-4 p-3 bg-white rounded">
+<h3 id="readerTitle" style="color:#0d5c3f; font-weight:800;">Quran Shareef</h3>
+<iframe id="quranFrame" class="quran-frame" src=""></iframe>
+<p style="font-size:13px; color:#888; margin-top:8px;">Agar Quran nazar na aaye to neeche wale button pe click karein.</p>
+<a id="openFull" href="https://quran.com/1" target="_blank" class="btn-green">Poora Page Kholein</a>
+</div>
+
+<div class="text-center mt-4 p-4 bg-white rounded">
+<h3 style="color:#0d5c3f;">Quran Seekhna Hai?</h3>
+<p>Tajweed ke saath Qari Sahab se seekhein.</p>
+<a href="admission.html" class="btn-green">Trial Class Book Karein</a>
+</div>
+</div>
+<div class="footer"><p><b>Dar Al-Quran Academy</b></p></div>
+
+<script>
+function openSurah(num, el){
+  document.querySelectorAll('.surah-card').forEach(c=>c.classList.remove('active'));
+  if(el) el.classList.add('active');
+  document.getElementById('reader').style.display='block';
+  document.getElementById('quranFrame').src='https://quran.com/'+num;
+  document.getElementById('openFull').href='https://quran.com/'+num;
+  var name = el ? el.querySelector('h5').innerText : 'Quran Shareef';
+  document.getElementById('readerTitle').innerText = name + ' - Tilawat';
+  document.getElementById('reader').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
+
+
