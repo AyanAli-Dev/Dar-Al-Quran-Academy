@@ -8,8 +8,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <style>
 *{font-family: 'Segoe UI', Arial, sans-serif;}
-body{background:#f1f4f8; margin:0;}
-.sidebar{position:fixed; left:0; top:0; width:260px; height:100vh; background:#0b2e23; color:white; padding:25px 0; z-index:100;}
+body{background:#f1f4f8; margin:0; overflow-x:hidden;}
+.sidebar{position:fixed; left:0; top:0; width:260px; height:100vh; background:#0b2e23; color:white; padding:25px 0; z-index:100; overflow-y:auto;}
 .sidebar .logo{padding:0 22px 20px; border-bottom:1px solid rgba(255,255,255,.15);}
 .sidebar .logo h3{font-weight:800; font-size:22px; margin:0;}
 .sidebar .logo p{font-size:12px; opacity:.7; margin:2px 0 0;}
@@ -32,15 +32,19 @@ table th{font-size:12px; text-transform:uppercase; color:#6b7a72;}
 .badge-new{background:#e6f4ec; color:#0d5c3f; padding:5px 10px; border-radius:20px; font-size:12px; font-weight:700;}
 .badge-trial{background:#fef4d8; color:#8a6500; padding:5px 10px; border-radius:20px; font-size:12px; font-weight:700;}
 .badge-active{background:#e8f0ff; color:#1e4fb0; padding:5px 10px; border-radius:20px; font-size:12px; font-weight:700;}
-.btn-green{background:#0d5c3f; color:white; border-radius:30px; padding:8px 18px; font-weight:700; border:none; font-size:14px;}
+.btn-green{background:#0d5c3f; color:white; border-radius:30px; padding:8px 18px; font-weight:700; border:none; font-size:14px; text-decoration:none; display:inline-block; text-align:center;}
 .btn-green:hover{background:#09452e; color:white;}
+.btn-gold{background:#c89b3c; color:white; border-radius:30px; padding:8px 18px; font-weight:700; border:none; font-size:14px; text-decoration:none; display:inline-block; text-align:center;}
+.btn-gold:hover{background:#b8892e; color:white;}
 .progress{height:8px; border-radius:10px;}
 .teacher-row{display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid #eef2f0;}
 .teacher-row:last-child{border:none;}
 .avatar{width:44px; height:44px; border-radius:50%; background:#0d5c3f; color:white; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:16px;}
 .whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
 .whatsapp-float:hover{ background:#1eb85a; color:white; transform:scale(1.1); }
-@media(max-width:900px){.sidebar{display:none;} .main{margin-left:0;} .search{display:none;}}
+.trial-box{background:linear-gradient(135deg,#0d5c3f,#12805a); color:white; border-radius:16px; padding:22px; box-shadow:0 4px 16px rgba(0,0,0,.08);}
+.trial-box h5{font-weight:800;}
+@media(max-width:900px){.sidebar{display:none;} .main{margin-left:0;} .search{display:none;} .topbar{padding:14px 16px;} .topbar h4{font-size:18px;}}
 </style>
 </head>
 <body>
@@ -53,23 +57,5 @@ table th{font-size:12px; text-transform:uppercase; color:#6b7a72;}
 <a href="teachers.html"><i class="bi bi-people"></i> Teachers</a>
 <a href="courses.html"><i class="bi bi-book"></i> Courses</a>
 <a href="quran.html"><i class="bi bi-book-half"></i> Quran</a>
-<a href="certificate.html"><i class="bi bi-award"></i> Certificate</a>
-<div class="label">WEBSITE</div>
-<a href="index.html"><i class="bi bi-house"></i> View Website</a>
-<a href="index.html"><i class="bi bi-box-arrow-left"></i> Logout</a>
-<div style="margin:25px 22px; background:#0d5c3f; padding:16px; border-radius:14px;">
-<p style="font-size:13px; margin:0; font-weight:700;">Need Help?</p><p style="font-size:12px; opacity:.8; margin:4px 0 10px;">info@daralquran.com</p><a href="admission.html" style="background:white; color:#0d5c3f; padding:7px 12px; border-radius:20px; font-size:12px; font-weight:800; display:inline-block;">WhatsApp Support</a>
-</div>
-</div>
-
-<div class="main">
-<div class="topbar">
-<div><h4>Welcome Back, Admin 👋</h4><small style="color:#6b7a72;">Monday • 16 Dec 2026 • Dar Al-Quran Academy</small></div>
-<div class="d-flex align-items-center gap-3"><input class="search" placeholder="🔍 Search student, teacher..."><span style="background:#fef4d8; padding:8px 12px; border-radius:50%; font-size:18px;">🔔</span><div style="display:flex; align-items:center; gap:10px;"><div class="avatar" style="width:42px; height:42px;">A</div><div><b style="font-size:14px;">Ayan Ali</b><br><small style="color:#6b7a72;">Super Admin</small></div></div></div>
-</div>
-
-<div class="container-fluid p-4">
-<div class="row g-3 mb-4">
-<div class="col-md-3"><div class="stat"><div class="icon bg-green"><i class="bi bi-people"></i></div><h6>Total Students</h6><h2>1,247</h2><p style="color:#0d9a54;">▲ +48 this month • Active</p></div></div>
-<div class="col-md-3"><div class="stat"><div class="icon bg-gold"><i class="bi bi-person-badge"></i></div><h6>Total Teachers</h6><h2>7 Teachers</h2><p>3 Male • 4 Female • All Certified</p></div></div>
-<div class="col-md-3"><div class="stat"><div
+<a href="books.html"><i class="bi bi-journal-bookmark"></i> Books</a>
+<a href="certificate.html"><i class="bi bi-award"></i> Certificate
