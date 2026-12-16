@@ -20,21 +20,33 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
 .surah-card:hover{ transform:translateY(-6px); box-shadow:0 12px 25px rgba(13,92,63,.25); }
 .surah-card.active{ background:#0d5c3f; color:white; }
 .surah-card.active h5{ color:white; }
+.surah-card.active p{ color:#d4e8dd; }
 .surah-card h5{ color:#0d5c3f; font-weight:800; }
 .btn-green{ background:#0d5c3f; color:white; padding:8px 18px; border-radius:30px; text-decoration:none; font-weight:bold; display:inline-block; font-size:14px; transition:all .3s; border:none; cursor:pointer; }
 .btn-green:hover{ background:#c89b3c; color:white; transform:scale(1.05); }
+.btn-gold{ background:#c89b3c; color:white; padding:8px 18px; border-radius:30px; text-decoration:none; font-weight:bold; display:inline-block; font-size:14px; border:none; cursor:pointer; }
+.btn-gold:hover{ background:#b8892e; color:white; }
 .footer{ background:#0d3a28; color:white; padding:20px 0; margin-top:40px; text-align:center; }
 .quran-frame{ width:100%; height:600px; border:none; border-radius:12px; background:white; }
 .whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
 .whatsapp-float:hover{ background:#1eb85a; color:white; transform:scale(1.1); }
+.stack-btns{ display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
 @keyframes fadeUp{ from{ opacity:0; transform:translateY(20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes fadeDown{ from{ opacity:0; transform:translateY(-20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes smokeUp{ 0%{ transform:translateY(0) scale(1); opacity:0;} 30%{ opacity:.8;} 100%{ transform:translateY(-220px) scale(1.8); opacity:0;} }
+@media(max-width:768px){
+ .topbar a{ margin-right:12px; font-size:14px; }
+ .hero{ padding:35px 15px; }
+ .hero h1{ font-size:32px; }
+ .quran-frame{ height:450px; }
+ .stack-btns{ flex-direction:column; }
+ .stack-btns a{ width:100%; text-align:center; }
+}
 </style>
 </head>
 <body>
 <div class="topbar"><div class="container">
-<a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="admission.html">Admission</a>
+<a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a>
 </div></div>
 <div class="hero"><div class="container">
 <div class="smoke smoke1"></div><div class="smoke smoke2"></div><div class="smoke smoke3"></div>
@@ -59,16 +71,22 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
 <h3 id="readerTitle" style="color:#0d5c3f; font-weight:800;">Quran Shareef</h3>
 <iframe id="quranFrame" class="quran-frame" src=""></iframe>
 <p style="font-size:13px; color:#888; margin-top:8px;">Agar Quran nazar na aaye to neeche wale button pe click karein.</p>
+<div class="stack-btns">
 <a id="openFull" href="https://quran.com/1" target="_blank" class="btn-green">Poora Page Kholein</a>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Quran Seekhna Hai" target="_blank" class="btn-gold">💬 Quran Seekhna Hai?</a>
+</div>
 </div>
 
 <div class="text-center mt-4 p-4 bg-white rounded">
 <h3 style="color:#0d5c3f;">Quran Seekhna Hai?</h3>
 <p>Tajweed ke saath Qari Sahab se seekhein.</p>
+<div class="stack-btns">
 <a href="admission.html" class="btn-green">Trial Class Book Karein</a>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Quran Seekhna Hai" target="_blank" class="btn-gold">💬 WhatsApp Karein</a>
 </div>
 </div>
-<div class="footer"><p><b>Dar Al-Quran Academy</b></p></div>
+</div>
+<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>2026 Dar Al-Quran Academy - All Rights Reserved | info@daralquran.com</p></div>
 
 <a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
 
