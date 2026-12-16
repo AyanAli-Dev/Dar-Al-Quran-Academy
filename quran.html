@@ -25,6 +25,8 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
 .btn-green:hover{ background:#c89b3c; color:white; transform:scale(1.05); }
 .footer{ background:#0d3a28; color:white; padding:20px 0; margin-top:40px; text-align:center; }
 .quran-frame{ width:100%; height:600px; border:none; border-radius:12px; background:white; }
+.whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
+.whatsapp-float:hover{ background:#1eb85a; color:white; transform:scale(1.1); }
 @keyframes fadeUp{ from{ opacity:0; transform:translateY(20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes fadeDown{ from{ opacity:0; transform:translateY(-20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes smokeUp{ 0%{ transform:translateY(0) scale(1); opacity:0;} 30%{ opacity:.8;} 100%{ transform:translateY(-220px) scale(1.8); opacity:0;} }
@@ -68,6 +70,8 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
 </div>
 <div class="footer"><p><b>Dar Al-Quran Academy</b></p></div>
 
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+
 <script>
 function openSurah(num, el){
   document.querySelectorAll('.surah-card').forEach(c=>c.classList.remove('active'));
@@ -82,5 +86,3 @@ function openSurah(num, el){
 </script>
 </body>
 </html>
-
-
