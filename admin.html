@@ -5,57 +5,115 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Admin Dashboard - Dar Al-Quran Academy</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <style>
-*{font-family: 'Segoe UI', Arial, sans-serif;}
-body{background:#f1f4f8; margin:0; overflow-x:hidden;}
-.sidebar{position:fixed; left:0; top:0; width:260px; height:100vh; background:#0b2e23; color:white; padding:25px 0; z-index:100; overflow-y:auto;}
-.sidebar .logo{padding:0 22px 20px; border-bottom:1px solid rgba(255,255,255,.15);}
-.sidebar .logo h3{font-weight:800; font-size:22px; margin:0;}
-.sidebar .logo p{font-size:12px; opacity:.7; margin:2px 0 0;}
-.sidebar a{display:flex; align-items:center; gap:12px; color:#d6e8df; text-decoration:none; padding:12px 22px; font-size:15px; font-weight:600;}
-.sidebar a.active, .sidebar a:hover{background:#0d5c3f; color:white; border-left:4px solid #c89b3c;}
-.sidebar .label{padding:18px 22px 6px; font-size:11px; letter-spacing:1px; opacity:.6; font-weight:700;}
-.main{margin-left:260px; padding:0;}
-.topbar{background:white; padding:16px 30px; display:flex; justify-content:space-between; align-items:center; box-shadow:0 2px 10px rgba(0,0,0,.05); position:sticky; top:0; z-index:50;}
-.topbar h4{margin:0; font-weight:800; color:#0d3a28;}
-.search{ background:#f1f4f8; border:none; padding:9px 16px; border-radius:30px; width:300px; outline:none;}
-.stat{ background:white; border-radius:16px; padding:22px; box-shadow:0 4px 16px rgba(0,0,0,.05); height:100%; position:relative; overflow:hidden;}
-.stat h6{color:#6b7a72; font-size:13px; font-weight:700; text-transform:uppercase;}
-.stat h2{font-weight:800; color:#0d3a28; margin:6px 0 4px;}
-.stat p{font-size:13px; margin:0;}
-.stat .icon{position:absolute; right:18px; top:18px; width:52px; height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:24px;}
-.bg-green{background:#e6f4ec; color:#0d5c3f;} .bg-gold{background:#fef4d8; color:#b68a0a;} .bg-blue{background:#e8f0ff; color:#1e4fb0;} .bg-pink{background:#fdeaf1; color:#c02a6a;}
-.card-box{background:white; border-radius:16px; padding:22px; box-shadow:0 4px 16px rgba(0,0,0,.05);}
-.card-box h5{font-weight:800; color:#0d3a28;}
-table th{font-size:12px; text-transform:uppercase; color:#6b7a72;}
-.badge-new{background:#e6f4ec; color:#0d5c3f; padding:5px 10px; border-radius:20px; font-size:12px; font-weight:700;}
-.badge-trial{background:#fef4d8; color:#8a6500; padding:5px 10px; border-radius:20px; font-size:12px; font-weight:700;}
-.badge-active{background:#e8f0ff; color:#1e4fb0; padding:5px 10px; border-radius:20px; font-size:12px; font-weight:700;}
-.btn-green{background:#0d5c3f; color:white; border-radius:30px; padding:8px 18px; font-weight:700; border:none; font-size:14px; text-decoration:none; display:inline-block; text-align:center;}
-.btn-green:hover{background:#09452e; color:white;}
-.btn-gold{background:#c89b3c; color:white; border-radius:30px; padding:8px 18px; font-weight:700; border:none; font-size:14px; text-decoration:none; display:inline-block; text-align:center;}
-.btn-gold:hover{background:#b8892e; color:white;}
-.progress{height:8px; border-radius:10px;}
-.teacher-row{display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid #eef2f0;}
-.teacher-row:last-child{border:none;}
-.avatar{width:44px; height:44px; border-radius:50%; background:#0d5c3f; color:white; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:16px;}
-.whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
-.whatsapp-float:hover{ background:#1eb85a; color:white; transform:scale(1.1); }
-.trial-box{background:linear-gradient(135deg,#0d5c3f,#12805a); color:white; border-radius:16px; padding:22px; box-shadow:0 4px 16px rgba(0,0,0,.08);}
-.trial-box h5{font-weight:800;}
-@media(max-width:900px){.sidebar{display:none;} .main{margin-left:0;} .search{display:none;} .topbar{padding:14px 16px;} .topbar h4{font-size:18px;}}
+body{ background:#f2f5f2; font-family:Arial, sans-serif; margin:0; }
+.topbar{ background:#0d5c3f; color:white; padding:14px 0; }
+.topbar a{ color:white; text-decoration:none; margin-right:16px; font-weight:bold; font-size:14px; }
+.header{ background:white; padding:22px; border-radius:14px; box-shadow:0 4px 16px rgba(0,0,0,.06); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+.card-box{ background:white; border-radius:14px; padding:20px; box-shadow:0 4px 16px rgba(0,0,0,.06); height:100%; }
+.num{ font-size:32px; font-weight:800; color:#0d5c3f; }
+.label{ color:#666; font-size:14px; }
+.table-box{ background:white; border-radius:14px; padding:20px; box-shadow:0 4px 16px rgba(0,0,0,.06); overflow-x:auto; }
+.btn-green{ background:#0d5c3f; color:white; padding:8px 18px; border-radius:20px; text-decoration:none; font-weight:bold; display:inline-block; border:none; }
+.btn-gold{ background:#c89b3c; color:white; padding:8px 18px; border-radius:20px; text-decoration:none; font-weight:bold; display:inline-block; border:none; }
+.search{ padding:10px 14px; border:1px solid #ddd; border-radius:20px; width:100%; max-width:320px; }
+.badge-green{ background:#e6f4ec; color:#0d5c3f; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:bold; }
+.badge-gold{ background:#fdf3d7; color:#8a6d1a; padding:4px 10px; border-radius:20px; font-size:12px; font-weight:bold; }
+.trial-box{ background:linear-gradient(135deg,#0d5c3f,#12805a); color:white; border-radius:14px; padding:22px; }
+.footer{ background:#0d3a28; color:white; padding:20px 0; margin-top:40px; text-align:center; font-size:14px; }
+@media(max-width:768px){ .topbar a{ margin-right:10px; font-size:13px; } .num{ font-size:26px; } }
 </style>
 </head>
 <body>
 
-<div class="sidebar">
-<div class="logo"><h3>🕌 Dar Al-Quran</h3><p>ADMIN DASHBOARD • v2.0</p></div>
-<div class="label">MAIN MENU</div>
-<a href="admin.html" class="active"><i class="bi bi-grid"></i> Dashboard</a>
-<a href="admission.html"><i class="bi bi-person-plus"></i> Admissions</a>
-<a href="teachers.html"><i class="bi bi-people"></i> Teachers</a>
-<a href="courses.html"><i class="bi bi-book"></i> Courses</a>
-<a href="quran.html"><i class="bi bi-book-half"></i> Quran</a>
-<a href="books.html"><i class="bi bi-journal-bookmark"></i> Books</a>
-<a href="certificate.html"><i class="bi bi-award"></i> Certificate
+<div class="topbar"><div class="container">
+<a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a>
+</div></div>
+
+<div class="container py-4">
+
+<div class="header">
+<div>
+<h2 style="margin:0; color:#0d5c3f; font-weight:800;">Admin Dashboard</h2>
+<p style="margin:4px 0 0; color:#666;">Welcome Back, <b>Ayan Ali</b> - Super Admin | Dar Al-Quran Academy</p>
+</div>
+<div>
+<input type="text" id="searchInput" onkeyup="searchTable()" class="search" placeholder="Search student by name...">
+</div>
+</div>
+
+<div class="row g-3 mt-3">
+<div class="col-md-3 col-6"><div class="card-box"><div class="label">Total Students</div><div class="num">128</div><div style="color:green; font-size:13px;">▲ 12 New This Month</div></div></div>
+<div class="col-md-3 col-6"><div class="card-box"><div class="label">Total Teachers</div><div class="num">7</div><div style="color:#666; font-size:13px;">3 Male - 4 Female</div></div></div>
+<div class="col-md-3 col-6"><div class="card-box"><div class="label">Trial Classes</div><div class="num">18</div><div style="color:#c89b3c; font-size:13px;">3 Days Trial Class</div></div></div>
+<div class="col-md-3 col-6"><div class="card-box"><div class="label">Monthly Income</div><div class="num">Rs 1,85,000</div><div style="color:green; font-size:13px;">This Month</div></div></div>
+</div>
+
+<div class="row g-3 mt-3">
+<div class="col-md-8">
+<div class="table-box">
+<h4 style="color:#0d5c3f; font-weight:800;">Students List</h4>
+<p style="color:#666; font-size:14px;">Admission ke baad yahan student ka naam ayega. Abhi demo data hai.</p>
+<table class="table" id="studentTable">
+<thead><tr><th>Student</th><th>Course</th><th>Teacher</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td><b>【entity-Ahmed Khan¦canonical_name=Ahmed Khan】</b><br><span style="font-size:12px; color:#888;">Karachi</span></td><td>Nazra Quran</td><td>Qari Ahmad</td><td><span class="badge-green">Active</span></td></tr>
+<tr><td><b>Fatima Noor</b><br><span style="font-size:12px; color:#888;">Lahore</span></td><td>Tajweed</td><td>Ustadha Fatima</td><td><span class="badge-green">Active</span></td></tr>
+<tr><td><b>Usman Ali</b><br><span style="font-size:12px; color:#888;">USA</span></td><td>Hifz-e-Quran</td><td>Qari Usman</td><td><span class="badge-gold">Trial</span></td></tr>
+<tr><td><b>【entity-Ayesha Siddiqui¦canonical_name=Ayesha Siddiqui】</b><br><span style="font-size:12px; color:#888;">Islamabad</span></td><td>Arabic</td><td>Ustadha Ayesha</td><td><span class="badge-green">Active</span></td></tr>
+<tr><td><b> Bilal Ahmed</b><br><span style="font-size:12px; color:#888;">Karachi</span></td><td>Nazra Quran</td><td>Maulana Bilal</td><td><span class="badge-gold">Trial</span></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="col-md-4">
+<div class="trial-box">
+<h4 style="font-weight:800;">3 Days Trial Class</h4>
+<p style="font-size:14px;">New student ko 3 din ki FREE Trial Class dein. Trial ke baad student decide karega.</p>
+<p><b>Today Trial:</b> 4 Students<br><b>Tomorrow:</b> 3 Students</p>
+<a href="admission.html" class="btn-gold">View Admissions</a>
+</div>
+<br>
+<div class="card-box">
+<h5 style="color:#0d5c3f; font-weight:800;">Teachers - Today Schedule</h5>
+<p style="font-size:14px; line-height:2;">
+<b>Qari Ahmad</b> - 4:00 PM - Nazra<br>
+<b>Ustadha Fatima</b> - 5:00 PM - Tajweed (Girls)<br>
+<b>Qari Usman</b> - 6:00 PM - Hifz<br>
+<b>Maulana Bilal</b> - 7:00 PM - Arabic<br>
+<b>Ustadha Hafsa</b> - 9:00 PM - USA Batch
+</p>
+<a href="certificate.html" class="btn-green">Issue Certificate</a>
+</div>
+</div>
+</div>
+
+<div class="table-box mt-3">
+<h4 style="color:#0d5c3f; font-weight:800;">Courses & Fees</h4>
+<table class="table">
+<thead><tr><th>Course</th><th>Fee</th><th>Duration</th><th>Students</th></tr></thead>
+<tbody>
+<tr><td>Nazra Quran</td><td>Rs 1,200 / month</td><td>30 Min - Mon to Sat</td><td>48</td></tr>
+<tr><td>Hifz-e-Quran</td><td>Rs 2,000 / month</td><td>30 Min - Mon to Sat</td><td>35</td></tr>
+<tr><td>Tajweed</td><td>Rs 1,500 / month</td><td>30 Min - Mon to Sat</td><td>28</td></tr>
+<tr><td>Arabic Language</td><td>Rs 2,000 / month</td><td>30 Min - Mon to Sat</td><td>17</td></tr>
+</tbody>
+</table>
+</div>
+
+</div>
+
+<div class="footer"><b>Dar Al-Quran Academy</b> - Admin Panel | Super Admin: Ayan Ali | info@daralquran.com</div>
+
+<script>
+function searchTable(){
+  var input = document.getElementById("searchInput").value.toLowerCase();
+  var rows = document.getElementById("studentTable").getElementsByTagName("tr");
+  for(var i=1; i<rows.length; i++){
+    var txt = rows[i].textContent.toLowerCase();
+    rows[i].style.display = txt.indexOf(input) > -1 ? "" : "none";
+  }
+}
+</script>
+</body>
+</html>
