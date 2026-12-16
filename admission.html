@@ -6,94 +6,38 @@
 <title>Admission - Dar Al-Quran Academy</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <style>
-body{ background:#f6f8f5; font-family: Arial, sans-serif; }
-.topbar{ background:#0d5c3f; color:white; padding:12px 0; }
-.topbar a{ color:white; text-decoration:none; margin-right:18px; font-weight:bold; }
-.hero{ background:linear-gradient(135deg,#0d5c3f,#12805a); color:white; padding:40px 0; text-align:center; }
-.form-card{ background:white; border-radius:16px; padding:30px; box-shadow:0 5px 20px rgba(0,0,0,.08); }
-.btn-green{ background:#0d5c3f; color:white; padding:12px 28px; border-radius:30px; border:none; font-weight:bold; width:100%; }
-.btn-green:hover{ background:#09452e; color:white; }
-.footer{ background:#0d3a28; color:white; padding:20px 0; margin-top:40px; text-align:center; }
+body{background:#f6f8f5; font-family:Arial;}
+.topbar{background:#0d5c3f; color:white; padding:12px 0;}
+.topbar a{color:white; text-decoration:none; margin-right:18px; font-weight:bold;}
+.hero{background:#0d5c3f; color:white; padding:40px 0; text-align:center;}
+.box{background:white; border-radius:16px; padding:30px; box-shadow:0 4px 16px rgba(0,0,0,.07); max-width:600px; margin:30px auto;}
+input,select{width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; border-radius:10px;}
+.btn-green{background:#0d5c3f; color:white; padding:12px; width:100%; border:none; border-radius:30px; font-weight:700; font-size:16px;}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="container">
-<a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="admission.html">Admission</a>
+<div class="topbar"><div class="container"><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="admin.html">Admin</a></div></div>
+<div class="hero"><div class="container"><h1>Admission Form</h1><p>Fill the form to start your classes</p></div></div>
+<div class="container"><div class="box">
+<label>Student Name</label><input type="text" id="name" placeholder="Student Name">
+<label>Parent / Guardian Name</label><input type="text" id="parent" placeholder="Parent Name">
+<label>Country</label><input type="text" id="country" placeholder="Country">
+<label>Course</label>
+<select id="course"><option>Nazra Quran</option><option>Hifz-e-Quran</option><option>Tajweed</option><option>Arabic Language</option></select>
+<label>Preferred Time</label><input type="text" id="time" placeholder="e.g. 7:00 PM">
+<button class="btn-green" onclick="send()">Submit Admission on WhatsApp</button>
+<p style="text-align:center; font-size:13px; color:#777; margin-top:12px;">Your details will be sent securely via WhatsApp to the Academy.</p>
 </div></div>
-<div class="hero"><div class="container">
-<h1>Admission Form</h1>
-<p>Form bharein - FREE Trial Class Book Karein<br>No Advance Payment</p>
-</div></div>
-<div class="container py-4">
-<div class="row justify-content-center"><div class="col-md-7"><div class="form-card">
-<form onsubmit="sendToWhatsApp(event)">
-<label>Student Ka Naam *</label>
-<input id="sName" class="form-control mb-3" placeholder="Jaise: Ahmed Khan" required>
-<label>WhatsApp Number *</label>
-<input id="sPhone" class="form-control mb-3" placeholder="Jaise: 03001234567" required>
-<label>Course Chunein *</label>
-<select id="sCourse" class="form-control mb-3">
-<option>Nazra Quran - Rs 1,200 / month</option>
-<option>Hifz-e-Quran - Rs 2,000 / month</option>
-<option>Tajweed - Rs 1,500 / month</option>
-<option>Arabic + Islamic Studies - Rs 2,000 / month</option>
-</select>
-<label>Teacher Chunein</label>
-<select id="sTeacher" class="form-control mb-3">
-<option>Qari Muhammad Ahmad - Nazra & Hifz</option>
-<option>Qari Usman Ghani - Tajweed</option>
-<option>Maulana Bilal Ahmed - Arabic</option>
-<option>Ustadha Fatima Khan - Girls Only</option>
-<option>Ustadha Ayesha Siddiqui - Girls Only</option>
-<option>Ustadha Hafsa Ali - USA / Canada</option>
-</select>
-<label>Class Ka Time Chunein</label>
-<select id="sTime" class="form-control mb-3">
-<option>4:00 - 4:30 PM</option>
-<option>4:30 - 5:00 PM</option>
-<option>5:00 - 5:30 PM</option>
-<option>5:30 - 6:00 PM</option>
-<option>6:00 - 7:00 PM</option>
-<option>7:00 - 8:00 PM</option>
-<option>USA / Canada Time</option>
-</select>
-<label>Payment Ka Tareeqa</label>
-<select id="sPay" class="form-control mb-3">
-<option>Jazz Cash</option>
-<option>Easy Paisa</option>
-<option>Bank Transfer</option>
-</select>
-<button type="submit" class="btn-green">Admission Bhejo - WhatsApp Pe</button>
-<p style="font-size:13px; color:#888; text-align:center; margin-top:10px;">Button dabate hi WhatsApp khulega, tumhara form wahan likha hua aayega.<br>Bas SEND dabana hai.</p>
-</form>
-</div></div></div>
-</div>
-<div class="footer"><p><b>Dar Al-Quran Academy</b> | info@daralquran.com</p></div>
 <script>
-function sendToWhatsApp(e){
-  e.preventDefault();
-  var name = document.getElementById('sName').value;
-  var phone = document.getElementById('sPhone').value;
-  var course = document.getElementById('sCourse').value;
-  var teacher = document.getElementById('sTeacher').value;
-  var time = document.getElementById('sTime').value;
-  var pay = document.getElementById('sPay').value;
-  var msg = "Assalam-o-Alaikum! New Admission - Dar Al-Quran Academy%0A%0A" +
-  "Name: " + name + "%0A" +
-  "WhatsApp: " + phone + "%0A" +
-  "Course: " + course + "%0A" +
-  "Teacher: " + teacher + "%0A" +
-  "Time: " + time + "%0A" +
-  "Payment: " + pay + "%0A%0A" +
-  "Mujhe FREE Trial Class chahiye.";
-  // YAHAN APNA WHATSAPP NUMBER LIKHO - 92 ke saath, 0 ke baghair
-  // Misaal: Agar number 03001234567 hai to likho 923001234567
-  var myNumber = "923001234567";
-  window.open("https://wa.me/" + myNumber + "?text=" + msg, "_blank");
-  alert("Shukriya " + name + "! WhatsApp khul gaya hai, wahan SEND dabayein. Hum aap se jald rabta karenge.");
+function send(){
+var n=document.getElementById('name').value;
+var p=document.getElementById('parent').value;
+var c=document.getElementById('country').value;
+var co=document.getElementById('course').value;
+var t=document.getElementById('time').value;
+var msg="Assalam-o-Alaikum, New Admission%0AName: "+n+"%0AParent: "+p+"%0ACountry: "+c+"%0ACourse: "+co+"%0ATime: "+t;
+window.open("https://wa.me/923211718781?text="+msg,"_blank");
 }
 </script>
 </body>
 </html>
-
-
