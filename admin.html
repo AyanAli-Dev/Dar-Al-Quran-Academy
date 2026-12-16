@@ -13,6 +13,9 @@ body{ background:#FAF7F0; font-family:Arial, sans-serif; margin:0; color:#1a1a1a
 .topbar{ background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100; border-bottom:1px solid #222; }
 .topbar a{ color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px; }
 .logo{ font-weight:900; font-size:17px; }
+.hero-mini{ background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg'); background-size:cover; background-position:center; color:#fff; padding:40px 0 30px; text-align:center; border-radius:0 0 28px 28px; }
+.hero-mini h2{ font-weight:900; text-shadow:0 2px 20px rgba(0,0,0,.6); }
+.hero-mini p{ color:#eee; }
 .header{ background:#ffffff; padding:22px; border-radius:14px; border:1px solid #EDE6D9; box-shadow:0 6px 20px rgba(0,0,0,.03); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
 .card-box{ background:#ffffff; border:1px solid #EDE6D9; border-radius:14px; padding:20px; box-shadow:0 6px 20px rgba(0,0,0,.03); height:100%; }
 .num{ font-size:32px; font-weight:900; color:#111; }
@@ -35,6 +38,7 @@ body{ background:#FAF7F0; font-family:Arial, sans-serif; margin:0; color:#1a1a1a
 html.dark-mode, html.dark-mode body{ background:#000000 !important; color:#fff !important; }
 body.dark-mode{ background:#000000 !important; color:#fff !important; }
 body.dark-mode .topbar{ background:#000 !important; border-bottom:1px solid #333; }
+body.dark-mode .hero-mini{ background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg') !important; background-size:cover !important; background-position:center !important; }
 body.dark-mode .header, body.dark-mode .card-box, body.dark-mode .table-box{ background:#111 !important; color:#fff !important; border-color:#333; }
 body.dark-mode .num{ color:#fff !important; }
 body.dark-mode .search{ background:#1a1a1a !important; color:#fff !important; border-color:#333; }
@@ -59,6 +63,8 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 <button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button>
 </div>
 </div></div>
+
+<div class="hero-mini"><div class="container"><h2>Admin Dashboard</h2><p>Welcome Back, <b>Ayan Ali</b> - Super Admin</p></div></div>
 
 <div class="container py-4">
 
@@ -87,8 +93,36 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 <table class="table" id="studentTable">
 <thead><tr><th>Student</th><th>Course</th><th>Teacher</th><th>Status</th></tr></thead>
 <tbody>
-<tr><td><b>Ahmed Khan</b><br><span style="font-size:12px; color:#888;">Karachi</span></td><td>Nazra Quran</td><td>Qari Ahmad</td><td><span class="badge-black">Active</span></td></tr>
+<tr><td><b>【entity-Ahmed Khan¦canonical_name=Ahmed Khan】</b><br><span style="font-size:12px; color:#888;">Karachi</span></td><td>Nazra Quran</td><td>Qari Ahmad</td><td><span class="badge-black">Active</span></td></tr>
 <tr><td><b>Fatima Noor</b><br><span style="font-size:12px; color:#888;">Lahore</span></td><td>Tajweed</td><td>Ustadha Fatima</td><td><span class="badge-black">Active</span></td></tr>
 <tr><td><b>Usman Ali</b><br><span style="font-size:12px; color:#888;">USA</span></td><td>Hifz-e-Quran</td><td>Qari Usman</td><td><span class="badge-grey">Trial</span></td></tr>
-<tr><td><b>Ayesha Siddiqui</b><br><span style="font-size:12px; color:#888;">Islamabad</span></td><td>Arabic</td><td>Ustadha Ayesha</td><td><span class="badge-black">Active</span></td></tr>
-<tr><td><b>Bilal Ahmed</b><br><span style="font-size:12px; color:#888;">Karachi</span></td>
+<tr><td><b>【entity-Ayesha Siddiqui¦canonical_name=Ayesha Siddiqui】</b><br><span style="font-size:12px; color:#888;">Islamabad</span></td><td>Arabic</td><td>Ustadha Ayesha</td><td><span class="badge-black">Active</span></td></tr>
+<tr><td><b>Bilal Ahmed</b><br><span style="font-size:12px; color:#888;">Karachi</span></td><td>Nazra Quran</td><td>Qari Ahmad</td><td><span class="badge-black">Active</span></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="col-md-4">
+<div class="trial-box">
+<h4 style="font-weight:900;">Trial Classes</h4>
+<p>3 Days Trial Class</p>
+<p style="font-size:14px;">Naye students ke liye 3 din ki trial class. Trial ke baad admission confirm hota hai.</p>
+<a href="admission.html" class="btn-black" style="background:#fff;color:#111;">Book Trial</a>
+</div>
+<div class="card-box mt-3">
+<h5 style="font-weight:900;">Quick Links</h5>
+<p style="font-size:14px;"><a href="certificate.html" style="color:#111;">Certificate Issue Karein</a><br><a href="teachers.html" style="color:#111;">Teachers Dekhein</a><br><a href="admission.html" style="color:#111;">New Admission</a></p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com | Admin - Ayan Ali</p></div>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+<script>
+function searchTable(){var v=document.getElementById('searchInput').value.toLowerCase();var rows=document.querySelectorAll('#studentTable tbody tr');rows.forEach(function(r){r.style.display=r.innerText.toLowerCase().includes(v)?'':'none';});}
+function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
+if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
+</script>
+</body>
+</html>
