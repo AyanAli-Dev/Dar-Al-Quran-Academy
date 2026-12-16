@@ -11,9 +11,9 @@ body{background:#FAF7F0;font-family:Arial;color:#1a1a1a;overflow-x:hidden}
 .topbar{background:#111;color:#fff;padding:12px 0;position:sticky;top:0;z-index:100}
 .topbar a{color:#fff;text-decoration:none;margin-right:18px;font-weight:bold;font-size:14px}
 .logo{font-weight:900}
-.hero{background:#111;color:#fff;padding:55px 0 40px;text-align:center;border-radius:0 0 28px 28px}
-.hero h1{font-weight:900;font-size:42px}
-.hero p{color:#d9d9d9}
+.hero{background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff;padding:80px 0 60px;text-align:center;border-radius:0 0 28px 28px}
+.hero h1{font-weight:900;font-size:42px;text-shadow:0 2px 20px rgba(0,0,0,.6)}
+.hero p{color:#eee;text-shadow:0 1px 10px rgba(0,0,0,.6)}
 .hero-badge{display:inline-block;background:#FAF7F0;color:#111;padding:7px 16px;border-radius:30px;font-weight:800;font-size:13px;margin-bottom:14px}
 .surah-card{background:#fff;border:1px solid #EDE6D9;border-radius:14px;padding:18px;text-align:center;height:100%;cursor:pointer;transition:.3s;box-shadow:0 6px 20px rgba(0,0,0,.03)}
 .surah-card:hover{transform:translateY(-5px);box-shadow:0 12px 25px rgba(0,0,0,.09)}
@@ -23,36 +23,27 @@ body{background:#FAF7F0;font-family:Arial;color:#1a1a1a;overflow-x:hidden}
 .surah-card h5{font-weight:900;color:#111}
 .btn-black{background:#111;color:#fff;padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;border:1px solid #111;cursor:pointer}
 .btn-black:hover{background:#000;color:#fff}
+.btn-white{background:#fff;color:#000;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
 .reader{background:#fff;border:1px solid #EDE6D9;border-radius:14px;padding:22px;box-shadow:0 6px 20px rgba(0,0,0,.03)}
 .arabic{font-size:26px;line-height:2.1;text-align:right;direction:rtl}
 .footer{background:#111;color:#fff;padding:26px 0;margin-top:40px;text-align:center;border-radius:28px 28px 0 0}
 .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:999}
 .theme-btn{background:#fff;color:#000;border:none;padding:6px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:14px}
 body.dark-mode{background:#000!important;color:#fff!important}
+body.dark-mode .hero{background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg')!important;background-size:cover!important;background-position:center!important}
 body.dark-mode .surah-card,body.dark-mode .reader{background:#111!important;color:#fff!important;border-color:#333}
 body.dark-mode .surah-card h5{color:#fff!important}
 body.dark-mode .btn-black{background:#fff!important;color:#000!important}
-@media(max-width:768px){.topbar a{margin-right:11px;font-size:13px}.hero h1{font-size:30px}.arabic{font-size:22px}}
+@media(max-width:768px){.topbar a{margin-right:11px;font-size:13px}.hero h1{font-size:30px}.arabic{font-size:22px}.hero{padding:60px 15px 50px}}
 </style>
 </head>
 <body>
 <div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div class="logo">Dar Al-Quran Academy</div><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button></div></div></div>
-<div class="hero"><div class="container"><span class="hero-badge">30 Paray • 114 Surah</span><h1>Quran Shareef</h1><p>Tilawat, Tarjuma aur Tafseer ke liye</p><p style="font-size:14px">Neeche kisi bhi Surah pe click karein - Surah isi page pe khul jayegi</p></div></div>
+<div class="hero"><div class="container"><span class="hero-badge">30 Paray • 114 Surah</span><h1>Quran Shareef</h1><p>Tilawat, Tarjuma aur Tafseer ke liye</p><p style="font-size:14px">Neeche kisi bhi Surah pe click karein - Surah isi page pe khul jayegi</p><div style="margin-top:16px"><a href="admission.html" class="btn-white">Book 3 Days FREE Trial</a></div></div></div>
 <div class="container py-4">
 <div class="row g-3">
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(1,this)"><h5>1. Surah Fatiha</h5><p style="color:#666">7 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(2,this)"><h5>2. Surah Baqarah</h5><p style="color:#666">286 Ayat - Madani</p><button class="btn-black">Parho</button></div></div>
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(36,this)"><h5>36. Surah Yasin</h5><p style="color:#666">83 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(67,this)"><h5>67. Surah Mulk</h5><p style="color:#666">30 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
-<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(55,this)"><h5>55. Surah Rahman</h5><p style="color:#666">78 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
-<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(78,this)"><h5>78. Surah Naba</h5><p style="color:#666">40 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
-<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(112,this)"><h5>112. Surah Ikhlas</h5><p style="color:#666">4 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
-<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(114,this)"><h5>114. Surah Naas</h5><p style="color:#666">6 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
-</div>
-<div id="reader" style="display:none" class="reader mt-4"><h3 id="readerTitle" style="font-weight:900">Quran Shareef</h3><p id="readerText" class="arabic"></p><p id="readerTrans" style="color:#666"></p><div style="display:flex;gap:10px;flex-wrap:wrap"><a id="openFull" href="https://quran.com/1" target="_blank" class="btn-black">Poora Quran Kholein - Quran.com</a><a href="admission.html" class="btn-black">Trial Class Book Karein</a></div></div>
-<div class="text-center mt-4 p-4 reader"><h3 style="font-weight:900">Quran Seekhna Hai?</h3><p style="color:#666">Tajweed ke saath Qari Sahab se seekhein.</p><a href="admission.html" class="btn-black">Trial Class Book Karein</a></div>
-</div>
-<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>info@daralquran.com</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
-<script>
-var data={1:{t:"Surah Al-Fatiha - Tilawat",a:"بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَٰنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ ۝ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝ اهْد
+<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(55,this)"><h5>55. Surah Rahman</h5
