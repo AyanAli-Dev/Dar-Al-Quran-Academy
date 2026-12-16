@@ -27,9 +27,22 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
 .footer{ background:#0d3a28; color:white; padding:30px 0; margin-top:50px; text-align:center; }
 .whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
 .whatsapp-float:hover{ background:#1eb85a; color:white; transform:scale(1.1); }
+.hero-btns{ display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin-top:10px; }
+.stack-btns{ display:flex; flex-wrap:wrap; gap:12px; }
+.stack-btns a{ margin-left:0 !important; }
 @keyframes fadeUp{ from{ opacity:0; transform:translateY(20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes fadeDown{ from{ opacity:0; transform:translateY(-20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes smokeUp{ 0%{ transform:translateY(0) scale(1); opacity:0;} 30%{ opacity:.8;} 100%{ transform:translateY(-220px) scale(1.8); opacity:0;} }
+@media (max-width:768px){
+ .hero{ padding:45px 15px; }
+ .hero h1{ font-size:32px !important; line-height:1.25; }
+ .hero-btns{ flex-direction:column; align-items:center; gap:14px; }
+ .hero-btns a{ width:100% !important; max-width:330px; margin:0 !important; text-align:center; display:block; }
+ .stack-btns{ flex-direction:column; gap:12px; }
+ .stack-btns a{ width:100% !important; text-align:center; display:block; margin:0 !important; }
+ .btn-green, .btn-gold{ padding:14px 20px !important; }
+ .topbar a{ margin-right:12px; font-size:14px; }
+}
 </style>
 </head>
 <body>
@@ -43,8 +56,10 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
 <h1>Learn Quran Online With Expert Teachers</h1>
 <p>Nazra - Hifz - Tajweed - Arabic - Islamic Studies<br>Kids and Adults - 1 to 1 Classes - Male and Female Teachers</p>
 <br>
+<div class="hero-btns">
 <a href="admission.html" class="btn-gold">Apply For Admission - FREE Trial</a>
-<a href="quran.html" class="btn-green" style="background:white; color:#0d5c3f; margin-left:10px;">Quran Shareef</a>
+<a href="quran.html" class="btn-green" style="background:white; color:#0d5c3f;">Quran Shareef</a>
+</div>
 </div></div>
 
 <div class="container py-5">
@@ -75,8 +90,10 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
 <h3 style="color:#0d5c3f; font-weight:800;">Why Choose Us?</h3>
 <p>✓ Certified Teachers<br>✓ Free Trial Class<br>✓ Flexible Timing - Apna Time Choose Karo<br>✓ 1 to 1 Classes - Sirf Tumhara Bacha<br>✓ Certificate After Course<br>✓ Girls Ke Liye Sirf Female Teacher</p>
 <br>
+<div class="stack-btns">
 <a href="teachers.html" class="btn-green">Our Teachers Dekhein</a>
-<a href="admission.html" class="btn-green" style="background:#c89b3c; margin-left:8px;">Get Free Trial Class</a>
+<a href="admission.html" class="btn-green" style="background:#c89b3c;">Get Free Trial Class</a>
+</div>
 </div></div>
 </div>
 
@@ -90,6 +107,4 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; overflow-x:hidden; }
 
 <div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>2026 Dar Al-Quran Academy - All Rights Reserved | info@daralquran.com</p></div>
 
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
-</body>
-</html>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">
