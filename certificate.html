@@ -17,6 +17,7 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; }
 .cert h1{ color:#0d5c3f; font-weight:800; font-size:34px; }
 .cert h2{ color:#0d5c3f; font-weight:800; font-size:28px; margin:15px 0 5px; }
 .cert .gold-line{ width:120px; height:4px; background:#c89b3c; margin:12px auto; border-radius:10px; }
+.sign{ font-family: 'Brush Script MT', cursive; font-size:28px; color:#0d3a28; line-height:1; }
 @media print{ .topbar, .form-box, .no-print{ display:none !important; } .cert{ display:block !important; border:8px double #c89b3c; } }
 </style>
 </head>
@@ -28,7 +29,7 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; }
 
 <div class="container py-5">
 <h2 class="text-center" style="color:#0d5c3f; font-weight:800;">Certificate Generator</h2>
-<p class="text-center">Sirf Admin - Ayan Ali ke liye</p>
+<p class="text-center">Certificate Issued by Admin Only</p>
 
 <div class="row g-4 mt-3">
 <div class="col-md-4"><div class="form-box">
@@ -67,8 +68,8 @@ body{ background:#f6f8f5; font-family: Arial, sans-serif; }
 <p>Teacher: <b id="cTeacher">Qari Ahmad</b> &nbsp; | &nbsp; Date: <b id="cDate">16 Dec 2026</b></p>
 <br>
 <div class="d-flex justify-content-between" style="margin-top:30px;">
-<div><p style="border-top:2px solid #333; padding-top:5px; margin:0;"><b>Teacher Signature</b></p></div>
-<div><p style="border-top:2px solid #333; padding-top:5px; margin:0;"><b>Ayan Ali - Super Admin</b></p></div>
+<div><div class="sign" id="cTeacherSign">Qari Ahmad</div><p style="border-top:2px solid #333; padding-top:5px; margin:5px 0 0;"><b>Teacher Signature</b></p></div>
+<div><div class="sign">Ayan Ali</div><p style="border-top:2px solid #333; padding-top:5px; margin:5px 0 0;"><b>Super Admin</b></p></div>
 </div>
 <p style="font-size:12px; margin-top:20px; color:#888;">Dar Al-Quran Academy - Learn Quran Online, Anywhere in the World | info@daralquran.com</p>
 </div>
@@ -86,6 +87,7 @@ function makeCert(){
   document.getElementById('cName').innerText = n;
   document.getElementById('cCourse').innerText = c;
   document.getElementById('cTeacher').innerText = t;
+  document.getElementById('cTeacherSign').innerText = t;
   document.getElementById('cDate').innerText = d;
   document.getElementById('certBox').style.display = 'block';
   window.scrollTo(0, 300);
