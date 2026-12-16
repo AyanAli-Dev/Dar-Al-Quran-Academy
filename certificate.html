@@ -11,23 +11,31 @@ body{background:#FAF7F0;font-family:Arial;color:#1a1a1a}
 .topbar{background:#111;color:#fff;padding:12px 0;position:sticky;top:0;z-index:100}
 .topbar a{color:#fff;text-decoration:none;margin-right:18px;font-weight:bold;font-size:14px}
 .logo{font-weight:900}
+.hero{background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff;padding:80px 0 60px;text-align:center;border-radius:0 0 28px 28px}
+.hero h1{font-weight:900;font-size:36px;text-shadow:0 2px 20px rgba(0,0,0,.6)}
+.hero p{color:#eee;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.hero-badge{display:inline-block;background:#FAF7F0;color:#111;padding:7px 16px;border-radius:30px;font-weight:800;font-size:13px;margin-bottom:14px}
 .box{background:#fff;border:1px solid #EDE6D9;border-radius:16px;padding:28px;max-width:600px;margin:30px auto;box-shadow:0 6px 20px rgba(0,0,0,.03)}
 input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px;background:#fff}
 label{font-weight:700;font-size:14px}
 .btn-black{background:#111;color:#fff;padding:12px;width:100%;border:1px solid #111;border-radius:30px;font-weight:700;cursor:pointer}
 .btn-black:hover{background:#000;color:#fff}
+.btn-white{background:#fff;color:#000;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
 .cert{background:#fff;color:#000;border:3px double #111;border-radius:12px;padding:32px;text-align:center;max-width:650px;margin:20px auto}
 .footer{background:#111;color:#fff;padding:24px 0;text-align:center;margin-top:30px;border-radius:28px 28px 0 0}
 .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:999}
 .theme-btn{background:#fff;color:#000;border:none;padding:6px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:14px}
 body.dark-mode{background:#000!important;color:#fff!important}
+body.dark-mode .hero{background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg')!important;background-size:cover!important;background-position:center!important}
 body.dark-mode .box{background:#111!important;border-color:#333;color:#fff!important}
 body.dark-mode input,body.dark-mode select{background:#1a1a1a!important;color:#fff!important;border-color:#333}
 body.dark-mode .btn-black{background:#fff!important;color:#000!important}
+@media(max-width:768px){.topbar a{margin-right:11px;font-size:13px}.hero{padding:60px 15px 50px}.hero h1{font-size:30px}}
 </style>
 </head>
 <body>
 <div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div class="logo">Dar Al-Quran Academy</div><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button></div></div></div>
+<div class="hero"><div class="container"><span class="hero-badge">Certificate Issued by Admin Only</span><h1>Certificate</h1><p>Course complete hone pe Admin certificate issue karega</p></div></div>
 <div class="container"><div class="box">
 <h3 style="font-weight:900;text-align:center">Certificate Issued by Admin Only</h3>
 <p style="text-align:center;color:#666;font-size:14px">Ye certificate sirf Admin issue kar sakta hai.</p>
@@ -36,14 +44,7 @@ body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 <label>Teacher Name</label><input id="tName" placeholder="Teacher Name">
 <button class="btn-black" onclick="makeCert()">Generate Certificate</button>
 </div>
-<div id="certArea" style="display:none"><div class="cert"><p style="letter-spacing:3px;font-weight:800">DAR AL-QURAN ACADEMY</p><h2 style="font-weight:900">Certificate of Completion</h2><p>This is to certify that</p><h3 id="cName" style="font-weight:900"></h3><p>has successfully completed</p><h4 id="cCourse" style="font-weight:800"></h4><p style="margin-top:20px">Teacher Signature: <b id="cTeacher"></b> &nbsp; | &nbsp; Admin Signature: <b>Ayan Ali</b></p><p style="font-size:12px;color:#666">Certificate Issued by Admin Only - Dar Al-Quran Academy</p><button class="btn-black" style="width:auto;padding:10px 24px" onclick="window.print()">Print Certificate</button></div></div>
+<div id="certArea" style="display:none"><div class="cert"><p style="letter-spacing:3px;font-weight:800">DAR AL-QURAN ACADEMY</p><h2 style="font-weight:900">Certificate of Completion</h2><p>This is to certify that</p><h3 id="cName" style="font-weight:900"></h3><p>has successfully completed</p><h4 id="cCourse" style="font-weight:800"></h4><p style="margin-top:20px">Teacher Signature: <b id="cTeacher"></b> &nbsp; | &nbsp; Super Admin: <b>Ayan Ali</b></p><p style="font-size:12px;color:#666">Certificate Issued by Admin Only - Dar Al-Quran Academy</p><button class="btn-black" style="width:auto;padding:10px 24px" onclick="window.print()">Print Certificate</button></div></div>
 </div>
 <div class="footer"><p><b>Dar Al-Quran Academy</b> | info@daralquran.com</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
-<script>
-function makeCert(){var n=document.getElementById('sName').value;if(!n){alert('Please enter Student Name');return;}document.getElementById('cName').innerText=n;document.getElementById('cCourse').innerText=document.getElementById('sCourse').value;document.getElementById('cTeacher').innerText=document.getElementById('tName').value||'Teacher';document.getElementById('certArea').style.display='block';document.getElementById('certArea').scrollIntoView({behavior:'smooth'});}
-function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
-if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
-</script>
-</body>
-</html>
+<a href="https://wa.me/923211718781?text=Assalam-o-Ala
