@@ -14,46 +14,50 @@ body{background:#f6f8f5; font-family:Arial;}
 .card2{background:white; border-radius:16px; padding:20px; box-shadow:0 4px 16px rgba(0,0,0,.07); height:100%;}
 .card2 h5{font-weight:800; color:#0d3a28;}
 .card2 p{font-size:14px; color:#555;}
-.btn-read{background:#0d5c3f; color:white; padding:9px 18px; border-radius:30px; font-weight:700; font-size:14px; text-decoration:none; display:inline-block;}
+.btn-read{background:#0d5c3f; color:white; padding:9px 18px; border-radius:30px; font-weight:700; font-size:14px; text-decoration:none; display:inline-block; border:none; cursor:pointer;}
 .tag{font-size:11px; font-weight:800; padding:4px 10px; border-radius:20px; background:#eef6f0; color:#0d5c3f;}
+.trial{background:#ffcc00; color:#000; padding:8px 18px; border-radius:30px; font-weight:800; display:inline-block; margin-top:12px;}
 .footer{background:#0d3a28; color:white; padding:30px 0; margin-top:40px; text-align:center;}
 </style>
 </head>
 <body>
 <div class="topbar"><div class="container"><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="admin.html">Admin</a></div></div>
-<div class="hero"><div class="container"><h1>Islamic Books Library</h1><p>Har Firqay Ki Kitabein - Scroll Kar Ke Dekho</p></div></div>
+<div class="hero"><div class="container"><h1>Islamic Books Library</h1><span class="trial">3 Days Free Trial Class</span></div></div>
 <div class="container py-4">
-
 <h3>Seerat & Ambiya</h3>
 <div class="row g-3 mt-1">
-<div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">Seerat-un-Nabi</h5><p>Hamare Pyare Nabi ki zindagi.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">AMBIYA</span><h5 class="mt-2">Qasas-ul-Ambiya</h5><p>Saare Nabiyon ke qissay - Hazrat Adam se lekar Hazrat Muhammad tak.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">The Sealed Nectar</h5><p>Ar-Raheeq Al-Makhtum - Seerat ki mashhoor kitab.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">Seerat-un-Nabi</h5><p>Hamare Pyare Nabi ki zindagi.</p><button class="btn-read" onclick="openBook('Seerat-un-Nabi','https://archive.org/details/seeratunnabi')">Read Now</button></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">AMBIYA</span><h5 class="mt-2">Qasas-ul-Ambiya</h5><p>Saare Nabiyon ke qissay.</p><button class="btn-read" onclick="openBook('Qasas-ul-Ambiya','https://archive.org/details/qasasulambiya')">Read Now</button></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">The Sealed Nectar</h5><p>Ar-Raheeq Al-Makhtum - Seerat ki mashhoor kitab.</p><button class="btn-read" onclick="openBook('The Sealed Nectar','https://archive.org/details/the-sealed-nectar')">Read Now</button></div></div>
 </div>
-
 <h3 class="mt-5">Hadith & Fiqh Books</h3>
 <div class="row g-3 mt-1">
-<div class="col-md-3"><div class="card2"><span class="tag">SUNNI</span><h5 class="mt-2">Sahih Bukhari</h5><p>Hadith ki sab se sahih kitab.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">SUNNI</span><h5 class="mt-2">Sahih Muslim</h5><p>Hadith ki dusri sahih kitab.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">DEOBANDI</span><h5 class="mt-2">Bahishti Zewar</h5><p>Ghar ki zindagi, Namaz, Roza, Nikah, Talaq ke ahkam.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">AHL-E-HADITH</span><h5 class="mt-2">Riyaz-us-Saliheen</h5><p>Hadith se akhlaq aur zindagi guzarne ka tareeqa.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">SHIA</span><h5 class="mt-2">Al-Kafi</h5><p>Shia fiqh ki kitab - sirf study ke liye.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">COMPARATIVE</span><h5 class="mt-2">Bible - Christian Book</h5><p>Christian logon ki kitab - sirf maloomat ke liye.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">NON-MUSLIM</span><h5 class="mt-2">World Religions</h5><p>Duniya ke mazahib ke baare me basic maloomat.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">ENGLISH</span><h5 class="mt-2">Islam For Beginners</h5><p>Islam ki basic kitab - naye logon ke liye.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">SUNNI</span><h5 class="mt-2">Sahih Bukhari</h5><p>Hadith ki sab se sahih kitab.</p><button class="btn-read" onclick="openBook('Sahih Bukhari','https://archive.org/details/sahih-bukhari')">Read Now</button></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">SUNNI</span><h5 class="mt-2">Sahih Muslim</h5><p>Hadith ki dusri sahih kitab.</p><button class="btn-read" onclick="openBook('Sahih Muslim','https://archive.org/details/sahih-muslim')">Read Now</button></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">DEOBANDI</span><h5 class="mt-2">Bahishti Zewar</h5><p>Ghar ki zindagi, Namaz, Roza ke ahkam.</p><button class="btn-read" onclick="openBook('Bahishti Zewar','https://archive.org/details/bahishti-zewar')">Read Now</button></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">AHL-E-HADITH</span><h5 class="mt-2">Riyaz-us-Saliheen</h5><p>Hadith se akhlaq aur zindagi.</p><button class="btn-read" onclick="openBook('Riyaz-us-Saliheen','https://archive.org/details/riyad-us-saliheen')">Read Now</button></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">SHIA</span><h5 class="mt-2">Al-Kafi</h5><p>Shia fiqh ki kitab - sirf study ke liye.</p><button class="btn-read" onclick="openBook('Al-Kafi','https://archive.org/details/al-kafi')">Read Now</button></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">COMPARATIVE</span><h5 class="mt-2">Bible - Christian Book</h5><p>Christian logon ki kitab - sirf maloomat ke liye.</p><button class="btn-read" onclick="openBook('Bible','https://archive.org/details/bible')">Read Now</button></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">NON-MUSLIM</span><h5 class="mt-2">World Religions</h5><p>Duniya ke mazahib ke baare me maloomat.</p><button class="btn-read" onclick="openBook('World Religions','https://archive.org/details/world-religions')">Read Now</button></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">ENGLISH</span><h5 class="mt-2">Islam For Beginners</h5><p>Islam ki basic kitab.</p><button class="btn-read" onclick="openBook('Islam For Beginners','https://archive.org/details/islam-for-beginners')">Read Now</button></div></div>
 </div>
-
 <h3 class="mt-5">Nikah • Talaq • Kufu • Halal-Haram</h3>
 <div class="row g-3 mt-1">
-<div class="col-md-4"><div class="card2"><span class="tag">NIKAH</span><h5 class="mt-2">Kitab-un-Nikah</h5><p>Nikah ke ahkam - Meher, Wali, Gawah.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">MARRIED LIFE</span><h5 class="mt-2">Izdawaji Zindagi</h5><p>Shohar-Biwi ke huqooq, mohabbat, sabar.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">TALAQ</span><h5 class="mt-2">Kitab-ut-Talaq</h5><p>Talaq ke ahkam, iddat, khula, sulah ka tareeqa.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">KUFU</span><h5 class="mt-2">Kufu / Kafa'ah</h5><p>Shadi me barabri - Deen, akhlaq, family compatibility.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">HALAL-HARAM</span><h5 class="mt-2">Halal aur Haram</h5><p>Kya halal hai, kya haram hai - Khaana, kamai, rishte.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">HIFAZAT</span><h5 class="mt-2">Zina Se Bachao</h5><p>Nazar ki hifazat, haya aur paak zindagi.</p><a class="btn-read" href="admission.html">Read / Ask Teacher</a></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">NIKAH</span><h5 class="mt-2">Kitab-un-Nikah</h5><p>Nikah ke ahkam - Meher, Wali, Gawah.</p><button class="btn-read" onclick="openBook('Kitab-un-Nikah','https://archive.org/details/kitab-un-nikah')">Read Now</button></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">MARRIED LIFE</span><h5 class="mt-2">Izdawaji Zindagi</h5><p>Shohar-Biwi ke huqooq.</p><button class="btn-read" onclick="openBook('Izdawaji Zindagi','https://archive.org/details/izdawaji-zindagi')">Read Now</button></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">TALAQ</span><h5 class="mt-2">Kitab-ut-Talaq</h5><p>Talaq ke ahkam, iddat, khula.</p><button class="btn-read" onclick="openBook('Kitab-ut-Talaq','https://archive.org/details/kitab-ut-talaq')">Read Now</button></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">KUFU</span><h5 class="mt-2">Kufu / Kafa'ah</h5><p>Shadi me barabri - Deen, akhlaq.</p><button class="btn-read" onclick="openBook('Kufu','https://archive.org/details/kufu')">Read Now</button></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">HALAL-HARAM</span><h5 class="mt-2">Halal aur Haram</h5><p>Kya halal hai, kya haram hai.</p><button class="btn-read" onclick="openBook('Halal aur Haram','https://archive.org/details/halal-aur-haram')">Read Now</button></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">HIFAZAT</span><h5 class="mt-2">Zina Se Bachao</h5><p>Nazar ki hifazat, haya.</p><button class="btn-read" onclick="openBook('Zina Se Bachao','https://archive.org/details/zina-se-bachao')">Read Now</button></div></div>
 </div>
-
 </div>
 <div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com</p></div>
+<script>
+function openBook(name, link){
+alert("Assalam-o-Alaikum! Your book '" + name + "' is opening. For any question, contact us on WhatsApp.");
+window.open(link, "_blank");
+window.open("https://wa.me/923211718781?text=" + encodeURIComponent("Assalam-o-Alaikum, Mujhe ye book chahiye: " + name), "_blank");
+}
+</script>
 </body>
 </html>
