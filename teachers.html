@@ -9,26 +9,26 @@
 if(localStorage.getItem('theme')=='dark'){ document.documentElement.classList.add('dark-mode'); }
 </script>
 <style>
-body{ background:#ffffff; font-family: Arial, sans-serif; overflow-x:hidden; color:#000; }
-.topbar{ background:#000000; color:white; padding:12px 0; position:sticky; top:0; z-index:100; border-bottom:1px solid #222; }
+body{ background:#FAF7F0; font-family: Arial, sans-serif; overflow-x:hidden; color:#1a1a1a; }
+.topbar{ background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100; border-bottom:1px solid #222; }
 .topbar a{ color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px; }
 .logo{ font-weight:900; font-size:17px; }
-.hero{ background:#000000; color:white; padding:60px 0 45px; text-align:center; }
+.hero{ background:#111111; color:white; padding:60px 0 45px; text-align:center; border-radius:0 0 28px 28px; }
 .hero h1{ font-size:42px; font-weight:900; }
 .hero p{ color:#d9d9d9; }
-.hero-badge{ display:inline-block; background:#fff; color:#000; padding:7px 16px; border-radius:30px; font-weight:800; font-size:13px; margin-bottom:14px; }
-.teacher-card{ background:white; border:1px solid #e5e5e5; border-radius:18px; overflow:hidden; height:100%; transition:all .35s; }
-.teacher-card:hover{ transform:translateY(-6px); box-shadow:0 14px 30px rgba(0,0,0,.12); }
-.teacher-card img{ width:100%; height:400px; object-fit:contain; object-position:center; background:#f2f2f2; display:block; }
+.hero-badge{ display:inline-block; background:#FAF7F0; color:#111; padding:7px 16px; border-radius:30px; font-weight:800; font-size:13px; margin-bottom:14px; }
+.teacher-card{ background:#ffffff; border:1px solid #EDE6D9; border-radius:18px; overflow:hidden; height:100%; transition:all .35s; box-shadow:0 6px 20px rgba(0,0,0,.03); }
+.teacher-card:hover{ transform:translateY(-6px); box-shadow:0 14px 30px rgba(0,0,0,.09); }
+.teacher-card img{ width:100%; height:400px; object-fit:contain; object-position:center; background:#FAF7F0; display:block; }
 .teacher-body{ padding:22px; }
-.teacher-body h3{ color:#000; font-weight:900; margin-bottom:2px; }
-.role{ color:#000; font-weight:bold; margin-bottom:10px; font-size:14px; }
-.badge-box span{ background:#f2f2f2; color:#000; padding:5px 11px; border-radius:20px; font-size:13px; display:inline-block; margin:3px 3px 3px 0; font-weight:bold; }
-.stars{ color:#000; font-size:18px; font-weight:800; }
-.btn-black{ background:#000000; color:white; padding:11px 24px; border-radius:30px; text-decoration:none; font-weight:bold; display:inline-block; border:1px solid #000; }
-.btn-black:hover{ background:#222; color:white; transform:translateY(-2px); }
+.teacher-body h3{ color:#111; font-weight:900; margin-bottom:2px; }
+.role{ color:#111; font-weight:bold; margin-bottom:10px; font-size:14px; }
+.badge-box span{ background:#FAF7F0; color:#111; border:1px solid #EDE6D9; padding:5px 11px; border-radius:20px; font-size:13px; display:inline-block; margin:3px 3px 3px 0; font-weight:bold; }
+.stars{ color:#111; font-size:18px; font-weight:800; }
+.btn-black{ background:#111111; color:white; padding:11px 24px; border-radius:30px; text-decoration:none; font-weight:bold; display:inline-block; border:1px solid #111; }
+.btn-black:hover{ background:#000; color:white; transform:translateY(-2px); }
 .btn-white{ background:#fff; color:#000; padding:12px 26px; border-radius:30px; text-decoration:none; font-weight:bold; display:inline-block; }
-.footer{ background:#000000; color:white; padding:36px 0; margin-top:50px; text-align:center; }
+.footer{ background:#111111; color:white; padding:36px 0; margin-top:50px; text-align:center; border-radius:28px 28px 0 0; }
 .footer a{ color:#fff; text-decoration:none; }
 .whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
 .whatsapp-float:hover{ background:#1eb85a; color:white; transform:scale(1.1); }
@@ -42,7 +42,7 @@ body.dark-mode .hero{ background:#000 !important; }
 body.dark-mode .teacher-card{ background:#111 !important; color:#fff !important; border:1px solid #333; }
 body.dark-mode .teacher-card img{ background:#1a1a1a !important; }
 body.dark-mode .teacher-body h3, body.dark-mode .role, body.dark-mode .stars{ color:#fff !important; }
-body.dark-mode .badge-box span{ background:#222 !important; color:#fff !important; }
+body.dark-mode .badge-box span{ background:#222 !important; color:#fff !important; border-color:#333; }
 body.dark-mode .bg-white{ background:#111 !important; color:#fff !important; }
 body.dark-mode .footer{ background:#000 !important; border-top:1px solid #333; }
 body.dark-mode .btn-black{ background:#fff !important; color:#000 !important; }
@@ -82,62 +82,4 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 </div></div>
 <div class="col-md-4 reveal"><div class="teacher-card">
 <img src="teachers/qari-usman.jpg" alt="Qari Usman Ghani">
-<div class="teacher-body"><h3>Qari Usman Ghani</h3><div class="role">Qari Sahab - Tajweed & Qirat</div><div class="stars">★★★★★ 4.9 (188 students)</div><p style="color:#666; font-size:14px;">Tajweed aur Makharij ke specialist. Madina-style Tajweed parhatay hain. USA, UK, Canada ke students bhi hain.</p><div class="badge-box"><span>Tajweed</span><span>Qirat</span><span>Nazra</span></div><p><b>Fee:</b> Tajweed Rs 1,500 / month<br><b>Timing:</b> 5 PM - 11 PM</p><a href="admission.html" class="btn-black">Free Trial Class</a></div>
-</div></div>
-<div class="col-md-4 reveal"><div class="teacher-card">
-<img src="teachers/maulana-bilal.jpg" alt="Maulana Bilal Ahmed">
-<div class="teacher-body"><h3>Maulana Bilal Ahmed</h3><div class="role">Maulana - Arabic & Islamic Studies</div><div class="stars">★★★★★ 4.8 (165 students)</div><p style="color:#666; font-size:14px;">Young aur friendly teacher. Arabic, Namaz, Duas aur Islamic Studies bachon ko aasan Urdu me samjhatay hain.</p><div class="badge-box"><span>Arabic</span><span>Islamic Studies</span><span>Namaz / Duas</span></div><p><b>Fee:</b> Arabic Rs 2,000 / month<br><b>Timing:</b> 4 PM - 10 PM</p><a href="admission.html" class="btn-black">Free Trial Class</a></div>
-</div></div>
-</div>
-
-<h3 class="text-center mt-5" style="font-weight:900;">Female Teachers - Girls & Ladies Only</h3>
-<p class="text-center" style="color:#666;">Girls ke liye sirf female teacher parhayengi</p>
-<div class="row g-4 mt-2">
-<div class="col-md-6 reveal"><div class="teacher-card">
-<img src="teachers/fatima-niqab.jpg" alt="Ustadha Fatima Khan">
-<div class="teacher-body"><h3>Ustadha Fatima Khan</h3><div class="role">Female Teacher - For Girls & Ladies Only</div><div class="stars">★★★★★ 5.0 (230 students)</div><p style="color:#666; font-size:14px;">Qualified Alima. Sirf girls aur ladies ko parhati hain.</p><div class="badge-box"><span>Nazra</span><span>Hifz</span><span>Tajweed</span><span>Girls Only</span></div><p><b>Fee:</b> Nazra Rs 1,200 | Hifz Rs 2,000 / month<br><b>Students:</b> Karachi, Lahore, Islamabad, UK, USA</p><a href="admission.html" class="btn-black">Free Trial - Girls Only</a></div>
-</div></div>
-<div class="col-md-6 reveal"><div class="teacher-card">
-<img src="teachers/ayesha-niqab.jpg" alt="Ustadha Ayesha Siddiqui">
-<div class="teacher-body"><h3>Ustadha Ayesha Siddiqui</h3><div class="role">Female Teacher - Tajweed Specialist</div><div class="stars">★★★★★ 5.0 (198 students)</div><p style="color:#666; font-size:14px;">Tajweed specialist. Bachiyon ke liye best teacher.</p><div class="badge-box"><span>Tajweed</span><span>Qaida</span><span>Nazra</span><span>Girls Only</span></div><p><b>Fee:</b> Tajweed Rs 1,500 / month<br><b>Students:</b> Karachi, Punjab, Dubai, Saudi Arabia</p><a href="admission.html" class="btn-black">Free Trial - Girls Only</a></div>
-</div></div>
-<div class="col-md-6 reveal"><div class="teacher-card">
-<img src="teachers/maryam-niqab.jpg" alt="Ustadha Maryam Noor">
-<div class="teacher-body"><h3>Ustadha Maryam Noor</h3><div class="role">Female Teacher - Qirat & Bayan</div><div class="stars">★★★★★ 4.9 (175 students)</div><p style="color:#666; font-size:14px;">Ladies ke liye Dars-e-Quran ki specialist hain.</p><div class="badge-box"><span>Qirat</span><span>Dars-e-Quran</span><span>Girls Only</span></div><p><b>Fee:</b> Nazra Rs 1,200 / month<br><b>Students:</b> Karachi, Lahore, UK</p><a href="admission.html" class="btn-black">Free Trial - Girls Only</a></div>
-</div></div>
-<div class="col-md-6 reveal"><div class="teacher-card">
-<img src="teachers/hafsa-niqab.jpg" alt="Ustadha Hafsa Ali">
-<div class="teacher-body"><h3>Ustadha Hafsa Ali</h3><div class="role">Female Teacher - Online Classes Specialist</div><div class="stars">★★★★★ 5.0 (210 students)</div><p style="color:#666; font-size:14px;">Abroad ke bachon ke liye sab se best Online teacher.</p><div class="badge-box"><span>Online Quran</span><span>Hifz</span><span>Tajweed</span><span>Girls Only</span></div><p><b>Fee:</b> Hifz Rs 2,000 / month<br><b>Students:</b> USA, Canada, Australia, Karachi</p><a href="admission.html" class="btn-black">Free Trial - Girls Only</a></div>
-</div></div>
-</div>
-
-<div class="text-center mt-5 p-4 bg-white rounded reveal" style="border:1px solid #e5e5e5;">
-<h3 style="color:#000; font-weight:900;">Book Your 3 Days FREE Trial Class</h3>
-<p style="color:#666;">Admission Form bharein, hum aapko WhatsApp pe trial class confirm karenge.</p>
-<br>
-<a href="admission.html" class="btn-black">Book FREE Trial Class</a>
-</div>
-</div>
-
-<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>2026 Dar Al-Quran Academy - All Rights Reserved | info@daralquran.com</p><p><a href="courses.html">Courses</a> • <a href="books.html">Books</a> • <a href="faq.html">FAQ</a> • <a href="certificate.html">Certificate</a></p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
-
-<script>
-function toggleTheme(){
-  var b=document.body, h=document.documentElement;
-  b.classList.toggle('dark-mode'); h.classList.toggle('dark-mode');
-  var btn=document.getElementById('themeBtn');
-  if(b.classList.contains('dark-mode')){ btn.innerText='○ Light'; localStorage.setItem('theme','dark'); }
-  else{ btn.innerText='● Dark'; localStorage.setItem('theme','light'); }
-}
-if(localStorage.getItem('theme')=='dark'){
-  document.body.classList.add('dark-mode'); document.documentElement.classList.add('dark-mode');
-  var tb=document.getElementById('themeBtn'); if(tb) tb.innerText='○ Light';
-}
-var io = new IntersectionObserver(function(entries){
-  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
-},{threshold:0.12});
-document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
-</script>
-</body>
-</html>
+<div class="teacher-body"><h3>Qari Usman Ghani</h3><div class="role">Qari Sahab - Tajweed & Qirat</div><div class="stars">★★★★★ 4.9 (188 students)</div><p style="color:#666; font-size:14px;">Tajweed aur Makharij ke specialist. Madina-style Tajweed parhatay hain. USA, UK, Canada ke students bhi hain.</p><div class="badge-box"><span>Tajweed</span><span>Qirat</span><span>Nazra</span></div><p><b>Fee:</b> Tajweed Rs 1,500 / month<br><b>Timing:</b
