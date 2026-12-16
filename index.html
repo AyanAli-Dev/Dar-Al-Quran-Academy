@@ -15,9 +15,10 @@ body{ background:#FAF7F0; font-family: Arial, sans-serif; overflow-x:hidden; col
 .topbar a{ color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px; }
 .topbar a:hover{ opacity:.7; }
 .logo{ font-weight:900; font-size:17px; letter-spacing:.2px; }
-.hero{ background:#111111; color:white; padding:70px 0 50px; text-align:center; position:relative; overflow:hidden; border-radius:0 0 28px 28px; }
-.hero h1{ font-size:48px; font-weight:900; line-height:1.15; animation:fadeDown .8s ease; }
-.hero p{ font-size:17px; color:#d9d9d9; animation:fadeUp 1s ease; }
+/* MAKKAH HERO - FIXED */
+.hero{ background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg'); background-size:cover; background-position:center; background-repeat:no-repeat; color:white; padding:90px 0 70px; text-align:center; position:relative; overflow:hidden; border-radius:0 0 28px 28px; }
+.hero h1{ font-size:48px; font-weight:900; line-height:1.15; animation:fadeDown .8s ease; text-shadow:0 2px 20px rgba(0,0,0,.6); }
+.hero p{ font-size:17px; color:#eee; animation:fadeUp 1s ease; text-shadow:0 1px 10px rgba(0,0,0,.6); }
 .hero-badge{ display:inline-block; background:#FAF7F0; color:#111; padding:7px 16px; border-radius:30px; font-weight:800; font-size:13px; margin-bottom:16px; }
 .smoke{ position:absolute; background:rgba(255,255,255,.08); border-radius:50%; filter:blur(18px); animation:smokeUp 8s infinite ease-in-out; }
 .smoke1{ width:90px; height:90px; left:15%; bottom:-20px; }
@@ -46,7 +47,8 @@ body{ background:#FAF7F0; font-family: Arial, sans-serif; overflow-x:hidden; col
 .feature-box h5{ font-weight:900; margin-top:10px; }
 .timing-box{ background:#FAF7F0; padding:16px; border-radius:12px; font-size:14px; line-height:1.9; color:#111; border:1px solid #EDE6D9; }
 .review-card{ background:#ffffff; border:1px solid #EDE6D9; border-radius:18px; padding:24px; height:100%; box-shadow:0 6px 20px rgba(0,0,0,.03); }
-.cta-box{ background:#111; color:#fff; border-radius:20px; padding:36px 24px; text-align:center; }
+/* CTA BOX BHI MAKKAH WALA */
+.cta-box{ background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg'); background-size:cover; background-position:center; color:#fff; border-radius:20px; padding:36px 24px; text-align:center; }
 .footer{ background:#111111; color:white; padding:36px 0; margin-top:60px; text-align:center; border-radius:28px 28px 0 0; }
 .footer a{ color:#fff; text-decoration:none; }
 .whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
@@ -58,7 +60,7 @@ body{ background:#FAF7F0; font-family: Arial, sans-serif; overflow-x:hidden; col
 html.dark-mode, html.dark-mode body{ background:#000000 !important; color:#ffffff !important; }
 body.dark-mode{ background:#000000 !important; color:#ffffff !important; }
 body.dark-mode .topbar{ background:#000000 !important; border-bottom:1px solid #333; }
-body.dark-mode .hero{ background:#000000 !important; }
+body.dark-mode .hero{ background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg') !important; background-size:cover !important; background-position:center !important; }
 body.dark-mode .stats-bar, body.dark-mode .course-card, body.dark-mode .review-card, body.dark-mode .feature-box{ background:#111111 !important; color:#ffffff !important; border:1px solid #333; }
 body.dark-mode .bg-white{ background:#111111 !important; color:#ffffff !important; }
 body.dark-mode .timing-box{ background:#1a1a1a !important; color:#ffffff !important; border-color:#333; }
@@ -66,13 +68,13 @@ body.dark-mode h2, body.dark-mode h3, body.dark-mode h4, body.dark-mode h5{ colo
 body.dark-mode .section-sub, body.dark-mode .stat-label{ color:#bbb !important; }
 body.dark-mode .footer{ background:#000000 !important; border-top:1px solid #333; }
 body.dark-mode .btn-black, body.dark-mode .btn-outline{ background:#ffffff !important; color:#000000 !important; border-color:#fff; }
-body.dark-mode .cta-box{ background:#111 !important; border:1px solid #333; }
+body.dark-mode .cta-box{ background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg') !important; background-size:cover !important; background-position:center !important; border:1px solid #333; }
 body.dark-mode .theme-btn{ background:#ffffff !important; color:#000000 !important; }
 @keyframes fadeUp{ from{ opacity:0; transform:translateY(20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes fadeDown{ from{ opacity:0; transform:translateY(-20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes smokeUp{ 0%{ transform:translateY(0) scale(1); opacity:0;} 30%{ opacity:.8;} 100%{ transform:translateY(-220px) scale(1.8); opacity:0;} }
 @media (max-width:768px){
- .hero{ padding:48px 15px 40px; }
+ .hero{ padding:60px 15px 50px; }
  .hero h1{ font-size:32px !important; line-height:1.25; }
  .hero-btns{ flex-direction:column; align-items:center; gap:12px; }
  .hero-btns a{ width:100% !important; max-width:330px; margin:0 !important; text-align:center; display:block; }
@@ -137,4 +139,52 @@ body.dark-mode .theme-btn{ background:#ffffff !important; color:#000000 !importa
 <p class="section-sub">Bachon ke liye safe, parents ke liye easy</p>
 <div class="row g-3">
 <div class="col-md-4 col-6"><div class="feature-box"><div style="font-size:26px;">👨🏫</div><h5>Certified Teachers</h5><p style="color:#666; font-size:14px;">Experienced Qari Sahab aur qualified female teachers.</p></div></div>
-<div class="col-md-4 col-6"><div class="feature-box"><div style="font-size:26px;">🎁</
+<div class="col-md-4 col-6"><div class="feature-box"><div style="font-size:26px;">🎁</div><h5>3 Days FREE Trial</h5><p style="color:#666; font-size:14px;">Pehle 3 din trial lo, phir decide karo.</p></div></div>
+<div class="col-md-4 col-6"><div class="feature-box"><div style="font-size:26px;">⏰</div><h5>Flexible Timing</h5><p style="color:#666; font-size:14px;">Apna time choose karo - Pakistan, UK, USA, Dubai.</p></div></div>
+<div class="col-md-4 col-6"><div class="feature-box"><div style="font-size:26px;">👤</div><h5>1 to 1 Classes</h5><p style="color:#666; font-size:14px;">Sirf tumhara bacha, poori tawajjo usi pe.</p></div></div>
+<div class="col-md-4 col-6"><div class="feature-box"><div style="font-size:26px;">📜</div><h5>Certificate</h5><p style="color:#666; font-size:14px;">Course complete hone pe certificate diya jayega.</p></div></div>
+<div class="col-md-4 col-6"><div class="feature-box"><div style="font-size:26px;">👩🏫</div><h5>Girls - Female Only</h5><p style="color:#666; font-size:14px;">Girls aur ladies ke liye sirf female teacher.</p></div></div>
+</div>
+</div>
+
+<div class="container section reveal">
+<div class="row g-4">
+<div class="col-md-6"><div class="p-4 bg-white rounded" style="border:1px solid #EDE6D9;"><h3 style="font-weight:900;">Class Schedule</h3><div class="timing-box"><b>Mon - Sat | 30 Min Class | Sunday Chutti</b><br><b>4:00 - 4:30</b> - Slot 1 - Nazra / Hifz<br><b>4:30 - 5:00</b> - Slot 2 - Nazra / Tajweed<br><b>5:00 - 5:30</b> - Slot 3 - Hifz / Arabic<br><b>5:30 - 6:00</b> - Slot 4 - Tajweed / Nazra<br><b>6:00 - 10:00</b> - Baaki Slots - Apna Time Choose Karo<br><b>USA / Canada:</b> 9 AM - 5 PM USA Time - Ustadha Hafsa Ali</div><p style="font-size:14px; margin-top:10px; color:#666;">Har bache ki class uske apne time pe hogi. 2 bache ek time pe nahi honge.</p></div></div>
+<div class="col-md-6"><div class="p-4 bg-white rounded" style="border:1px solid #EDE6D9;"><h3 style="font-weight:900;">Quran Shareef Parhna Hai?</h3><p style="color:#666;">Tilawat, Tarjuma aur Tafseer ke liye Quran wala page kholein. Har Surah alag se di gayi hai.</p><br><div class="d-flex flex-wrap gap-2"><a href="quran.html" class="btn-black">Quran Shareef Kholein</a><a href="books.html" class="btn-black" style="background:#fff; color:#111;">Books Library</a></div><br><p style="font-size:14px; color:#666;">Payment: JazzCash | Easypaisa | Bank Transfer<br>Fee Baad Me, Pehle FREE Trial</p></div></div>
+</div>
+</div>
+
+<div class="container section reveal">
+<h2 class="section-title">What Parents Say</h2>
+<p class="section-sub">Hamare students aur parents ka feedback</p>
+<div class="row g-4">
+<div class="col-md-4"><div class="review-card"><p style="font-size:18px;">★★★★★</p><p>"Mere bete ne 3 mahine me Nazra khatam kar liya. Teacher bohat acha parhate hain, har roz report bhi dete hain."</p><p><b>- Ahmed, Karachi</b><br><span style="font-size:13px; color:#888;">Nazra Quran Student</span></p></div></div>
+<div class="col-md-4"><div class="review-card"><p style="font-size:18px;">★★★★★</p><p>"Beti ke liye Female Teacher chahiye thi, Ustadha Fatima ne bohat pyar se parhaya. Ab beti khud shauq se class leti hai."</p><p><b>- Fatima, Lahore</b><br><span style="font-size:13px; color:#888;">Parent - Tajweed Course</span></p></div></div>
+<div class="col-md-4"><div class="review-card"><p style="font-size:18px;">★★★★★</p><p>"USA se class le rahe hain, time bilkul hamare hisab se hai. Hifz me bohat achi tarakki hai, Alhamdulillah."</p><p><b>- Usman, USA</b><br><span style="font-size:13px; color:#888;">Hifz-e-Quran Student</span></p></div></div>
+</div>
+</div>
+
+<div class="container section reveal">
+<div class="cta-box"><h2 style="font-weight:900;">Book Your 3 Days FREE Trial Class</h2><p style="color:#ddd;">Admission Form bharein, hum aapko WhatsApp pe trial class confirm karenge.</p><br><a href="admission.html" class="btn-white">Book FREE Trial Class</a> <a href="faq.html" class="btn-outline" style="border-color:#fff; color:#fff; margin-left:8px;">Common Questions</a></div>
+</div>
+
+<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>2026 Dar Al-Quran Academy - All Rights Reserved | info@daralquran.com</p><p><a href="teachers.html">Teachers</a> • <a href="courses.html">Courses</a> • <a href="books.html">Books</a> • <a href="faq.html">FAQ</a> • <a href="certificate.html">Certificate</a></p></div>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+
+<script>
+function toggleTheme(){
+ var b=document.body, h=document.documentElement;
+ b.classList.toggle('dark-mode'); h.classList.toggle('dark-mode');
+ var btn=document.getElementById('themeBtn');
+ if(b.classList.contains('dark-mode')){ btn.innerText='○ Light'; localStorage.setItem('theme','dark'); }
+ else{ btn.innerText='● Dark'; localStorage.setItem('theme','light'); }
+}
+if(localStorage.getItem('theme')=='dark'){
+ document.body.classList.add('dark-mode'); document.documentElement.classList.add('dark-mode');
+ var tb=document.getElementById('themeBtn'); if(tb) tb.innerText='○ Light';
+}
+var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } }) },{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
