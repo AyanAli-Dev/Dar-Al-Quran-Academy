@@ -12,14 +12,15 @@ if(localStorage.getItem('theme')=='dark'){ document.documentElement.classList.ad
 body{background:#FAF7F0; font-family:Arial; overflow-x:hidden; color:#1a1a1a;}
 .topbar{background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100;}
 .topbar a{color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px;}
-.hero{background:#111111; color:white; padding:40px 0; text-align:center; border-radius:0 0 28px 28px;}
-.hero h1{font-size:36px; font-weight:900;}
-.hero p{color:#d9d9d9;}
+.hero{background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg'); background-size:cover; background-position:center; background-repeat:no-repeat; color:white; padding:80px 0 60px; text-align:center; border-radius:0 0 28px 28px;}
+.hero h1{font-size:36px; font-weight:900; text-shadow:0 2px 20px rgba(0,0,0,.6);}
+.hero p{color:#eee; text-shadow:0 1px 10px rgba(0,0,0,.6);}
 .card2{background:#ffffff; border:1px solid #EDE6D9; border-radius:16px; padding:20px; box-shadow:0 6px 20px rgba(0,0,0,.03); height:100%;}
 .card2 h5{font-weight:900; color:#111111;}
 .card2 p{font-size:14px; color:#666;}
 .btn-read{background:#111111; color:white; padding:11px 22px; border-radius:30px; font-weight:700; font-size:14px; border:none; cursor:pointer; text-decoration:none; display:block; width:100%; text-align:center;}
 .btn-read:hover{background:#000000; color:white;}
+.btn-white{background:#fff; color:#000; padding:12px 26px; border-radius:30px; text-decoration:none; font-weight:bold; display:inline-block;}
 .tag{font-size:11px; font-weight:800; padding:4px 10px; border-radius:20px; background:#FAF7F0; color:#111; border:1px solid #EDE6D9;}
 .footer{background:#111111; color:white; padding:30px 0; margin-top:40px; text-align:center; border-radius:28px 28px 0 0;}
 .whatsapp-float{position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999;}
@@ -28,7 +29,7 @@ body{background:#FAF7F0; font-family:Arial; overflow-x:hidden; color:#1a1a1a;}
 html.dark-mode, html.dark-mode body{ background:#000000 !important; color:#fff !important; }
 body.dark-mode{ background:#000000 !important; color:#fff !important; }
 body.dark-mode .topbar{ background:#000 !important; border-bottom:1px solid #333; }
-body.dark-mode .hero{ background:#000 !important; border-bottom:1px solid #333; }
+body.dark-mode .hero{ background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg') !important; background-size:cover !important; background-position:center !important; }
 body.dark-mode .card2{ background:#111111 !important; color:#fff !important; border:1px solid #333; }
 body.dark-mode .card2 h5{ color:#fff !important; }
 body.dark-mode .card2 p{ color:#ccc !important; }
@@ -39,6 +40,7 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 @media(max-width:768px){
  .topbar a{margin-right:12px; font-size:14px;}
  .hero h1{font-size:28px;}
+ .hero{padding:60px 15px 50px;}
  .card2{padding:18px;}
  .btn-read{width:100%; text-align:center; margin:4px 0 0 0; display:block;}
  .theme-btn{ margin-top:6px; display:inline-block; }
@@ -47,29 +49,42 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 </head>
 <body>
 <div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a></div><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button></div></div>
-<div class="hero"><div class="container"><h1>Islamic Books Library</h1><p>Har book alag link pe khulegi</p></div></div>
+<div class="hero"><div class="container"><h1>Islamic Books Library</h1><p>Har book alag link pe khulegi</p><div style="margin-top:16px"><a href="admission.html" class="btn-white">Admission</a></div></div></div>
 <div class="container py-4">
 <h3 style="font-weight:900">Seerat & Ambiya</h3>
 <div class="row g-3 mt-1">
-<div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">Seerat-un-Nabi</h5><p>Hamare Pyare Nabi ki zindagi.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/Muhammad')">Read Now</button></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">AMBIYA</span><h5 class="mt-2">Qasas-ul-Ambiya</h5><p>Saare Nabiyon ke qissay.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/Prophets_in_Islam')">Read Now</button></div></div>
-<div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">The Sealed Nectar</h5><p>Ar-Raheeq Al-Makhtum - Seerat ki mashhoor kitab.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/Ar-Raheeq_Al-Makhtum')">Read Now</button></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">Seerat-un-Nabi</h5><p>Hamare Pyare Nabi ki zindagi.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Muhammad" target="_blank">Read Now</a></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">AMBIYA</span><h5 class="mt-2">Qasas-ul-Ambiya</h5><p>Saare Nabiyon ke qissay.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Prophets_in_Islam" target="_blank">Read Now</a></div></div>
+<div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">The Sealed Nectar</h5><p>Ar-Raheeq Al-Makhtum - Seerat ki mashhoor kitab.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Ar-Raheeq_Al-Makhtum" target="_blank">Read Now</a></div></div>
 </div>
 
 <h3 class="mt-5" style="font-weight:900">Hadith & Fiqh Books</h3>
 <div class="row g-3 mt-1">
-<div class="col-md-3"><div class="card2"><span class="tag">HADITH</span><h5 class="mt-2">Sahih Bukhari</h5><p>Hadith ki sab se sahih kitab.</p><button class="btn-read" onclick="openBook('https://sunnah.com/bukhari')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">HADITH</span><h5 class="mt-2">Sahih Muslim</h5><p>Hadith ki dusri sahih kitab.</p><button class="btn-read" onclick="openBook('https://sunnah.com/muslim')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">FIQH</span><h5 class="mt-2">Bahishti Zewar</h5><p>Ghar ki zindagi, Namaz, Roza ke ahkam.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/Bahishti_Zewar')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">HADITH</span><h5 class="mt-2">Riyaz-us-Saliheen</h5><p>Hadith se akhlaq aur zindagi.</p><button class="btn-read" onclick="openBook('https://sunnah.com/riyadussalihin')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">FIQH</span><h5 class="mt-2">Al-Kafi</h5><p>Fiqh ki kitab - sirf study ke liye.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/Al-Kafi')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">STUDY</span><h5 class="mt-2">Bible - Christian Book</h5><p>Christian logon ki kitab - sirf maloomat ke liye.</p><button class="btn-read" onclick="openBook('https://www.bible.com/bible/111/GEN.1.NIV')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">STUDY</span><h5 class="mt-2">World Religions</h5><p>Duniya ke mazahib ke baare me maloomat.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/World_religion')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">DUAS</span><h5 class="mt-2">Fortress of the Muslim</h5><p>Hisnul Muslim - Daily Duas.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/Fortress_of_the_Muslim')">Read Now</button></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">HADITH</span><h5 class="mt-2">Sahih Bukhari</h5><p>Hadith ki sab se sahih kitab.</p><a class="btn-read" href="https://sunnah.com/bukhari" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">HADITH</span><h5 class="mt-2">Sahih Muslim</h5><p>Hadith ki dusri sahih kitab.</p><a class="btn-read" href="https://sunnah.com/muslim" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">FIQH</span><h5 class="mt-2">Bahishti Zewar</h5><p>Ghar ki zindagi, Namaz, Roza ke ahkam.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Bahishti_Zewar" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">HADITH</span><h5 class="mt-2">Riyaz-us-Saliheen</h5><p>Hadith se akhlaq aur zindagi.</p><a class="btn-read" href="https://sunnah.com/riyadussalihin" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">FIQH</span><h5 class="mt-2">Al-Kafi</h5><p>Fiqh ki kitab - sirf study ke liye.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Al-Kafi" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">STUDY</span><h5 class="mt-2">Bible - Christian Book</h5><p>Christian logon ki kitab - sirf maloomat ke liye.</p><a class="btn-read" href="https://www.bible.com/bible/111/GEN.1.NIV" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">STUDY</span><h5 class="mt-2">World Religions</h5><p>Duniya ke mazahib ke baare me maloomat.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/World_religion" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">DUAS</span><h5 class="mt-2">Fortress of the Muslim</h5><p>Hisnul Muslim - Daily Duas.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Fortress_of_the_Muslim" target="_blank">Read Now</a></div></div>
 </div>
 
 <h3 class="mt-5" style="font-weight:900">Nikah, Talaq & Family</h3>
 <div class="row g-3 mt-1">
-<div class="col-md-3"><div class="card2"><span class="tag">NIKAH</span><h5 class="mt-2">Nikah - Marriage in Islam</h5><p>Nikah ke ahkam, haqooq aur sunnat tareeqa.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/Marriage_in_Islam')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">TALAQ</span><h5 class="mt-2">Talaq - Divorce Rules</h5><p>Talaq ke ahkam aur iddat ke masail.</p><button class="btn-read" onclick="openBook('https://en.wikipedia.org/wiki/Divorce_in_Islam')">Read Now</button></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">KUFU</span><h5 class="mt-2">Kufu - Compatibility</h5><p>Rishtay me barabari aur kufu ka matlab.</p><button class="btn-read" onclick
+<div class="col-md-3"><div class="card2"><span class="tag">NIKAH</span><h5 class="mt-2">Nikah - Marriage in Islam</h5><p>Nikah ke ahkam, haqooq aur sunnat tareeqa.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Marriage_in_Islam" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">TALAQ</span><h5 class="mt-2">Talaq - Divorce Rules</h5><p>Talaq ke ahkam aur iddat ke masail.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Divorce_in_Islam" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">KUFU</span><h5 class="mt-2">Kufu - Compatibility</h5><p>Rishtay me barabari aur kufu ka matlab.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Kafa%27a" target="_blank">Read Now</a></div></div>
+<div class="col-md-3"><div class="card2"><span class="tag">FAMILY</span><h5 class="mt-2">Huqooq - Rights in Islam</h5><p>Maa Baap, Biwi, Bachon ke haqooq.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Islamic_family_law" target="_blank">Read Now</a></div></div>
+</div>
+
+<div class="text-center mt-5 p-4" style="background:#fff;border:1px solid #EDE6D9;border-radius:16px"><h3 style="font-weight:900">Koi Book Chahiye?</h3><p style="color:#666">WhatsApp pe book ka naam bhejein, hum link bhej denge.</p><a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Book Chahiye" target="_blank" class="btn-read" style="max-width:300px;margin:auto">WhatsApp Pe Book Mangwayein</a></div>
+</div>
+<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com</p></div>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+<script>
+function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
+if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
+</script>
+</body>
+</html>
