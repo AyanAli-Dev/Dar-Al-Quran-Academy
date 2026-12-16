@@ -5,36 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Admission - Dar Al-Quran Academy</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script>if(localStorage.getItem('theme')=='dark'){document.documentElement.classList.add('dark-mode');}</script>
 <style>
-body{background:#f6f8f5; font-family:Arial; overflow-x:hidden;}
-.topbar{background:#0d5c3f; color:white; padding:12px 0;}
-.topbar a{color:white; text-decoration:none; margin-right:18px; font-weight:bold;}
-.hero{background:linear-gradient(135deg,#0d5c3f,#12805a); color:white; padding:45px 0; text-align:center;}
-.box{background:white; border-radius:16px; padding:30px; box-shadow:0 4px 16px rgba(0,0,0,.07); max-width:600px; margin:30px auto;}
-input,select{width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; border-radius:10px; font-size:15px;}
-.btn-green{background:#0d5c3f; color:white; padding:14px; width:100%; border:none; border-radius:30px; font-weight:700; font-size:16px; display:block; text-align:center; text-decoration:none;}
-.btn-green:hover{background:#0a4a33; color:white;}
-.btn-gold{background:#c89b3c; color:white; padding:14px; width:100%; border:none; border-radius:30px; font-weight:700; font-size:16px; display:block; text-align:center; text-decoration:none;}
-.btn-gold:hover{background:#b8892e; color:white;}
+body{background:#FAF7F0; font-family:Arial; overflow-x:hidden; color:#1a1a1a;}
+.topbar{background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100;}
+.topbar a{color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px;}
+.logo{font-weight:900;}
+.hero{background:#111111; color:white; padding:55px 0 40px; text-align:center; border-radius:0 0 28px 28px;}
+.hero h1{font-weight:900; font-size:36px;}
+.hero p{color:#d9d9d9;}
+.hero-badge{display:inline-block; background:#FAF7F0; color:#111; padding:7px 16px; border-radius:30px; font-weight:800; font-size:13px; margin-bottom:14px;}
+.box{background:#ffffff; border:1px solid #EDE6D9; border-radius:18px; padding:30px; box-shadow:0 6px 20px rgba(0,0,0,.03); max-width:600px; margin:30px auto;}
+input,select{width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; border-radius:10px; font-size:15px; background:#fff; color:#111;}
+input:focus,select:focus{outline:none; border-color:#111;}
+label{font-weight:700; font-size:14px; margin-top:6px; display:block;}
+.btn-black{background:#111111; color:white; padding:14px; width:100%; border:1px solid #111; border-radius:30px; font-weight:700; font-size:16px; display:block; text-align:center; text-decoration:none; cursor:pointer;}
+.btn-black:hover{background:#000; color:white;}
+.btn-outline{background:#fff; color:#111; padding:14px; width:100%; border:1.5px solid #111; border-radius:30px; font-weight:700; font-size:16px; display:block; text-align:center; text-decoration:none;}
+.btn-outline:hover{background:#111; color:#fff;}
 .divider{text-align:center; margin:18px 0; color:#888; font-size:14px; position:relative;}
-.divider:before,.divider:after{content:""; display:inline-block; width:35%; height:1px; background:#ddd; vertical-align:middle; margin:0 8px;}
+.divider:before,.divider:after{content:""; display:inline-block; width:35%; height:1px; background:#EDE6D9; vertical-align:middle; margin:0 8px;}
+.footer{background:#111111; color:#fff; padding:26px 0; margin-top:30px; text-align:center; border-radius:28px 28px 0 0;}
 .whatsapp-float{position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999;}
 .whatsapp-float:hover{background:#1eb85a; color:white; transform:scale(1.1);}
+.theme-btn{background:#fff; color:#000; border:none; padding:6px 14px; border-radius:20px; font-weight:800; cursor:pointer; font-size:14px; margin-left:2px;}
+body.dark-mode{background:#000!important; color:#fff!important;}
+body.dark-mode .box{background:#111!important; color:#fff!important; border-color:#333;}
+body.dark-mode input,body.dark-mode select{background:#1a1a1a!important; color:#fff!important; border-color:#333;}
+body.dark-mode .btn-black{background:#fff!important; color:#000!important;}
+body.dark-mode .btn-outline{background:transparent!important; color:#fff!important; border-color:#fff!important;}
 @media(max-width:768px){
- .topbar a{margin-right:12px; font-size:14px;}
+ .topbar a{margin-right:11px; font-size:13px;}
  .box{padding:20px; margin:20px 12px;}
- .hero{padding:35px 15px;}
+ .hero{padding:40px 15px;}
+ .theme-btn{margin-top:6px; display:inline-block;}
 }
 </style>
 </head>
 <body>
-<div class="topbar"><div class="container"><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a></div></div>
-<div class="hero"><div class="container"><h1 style="font-weight:800;">Admission Form</h1><p>3 Days FREE Trial Class - Fill the form to start your classes</p></div></div>
+<div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div class="logo">Dar Al-Quran Academy</div><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button></div></div></div>
+<div class="hero"><div class="container"><span class="hero-badge">3 Days FREE Trial Class</span><h1>Admission Form</h1><p>Fill the form to start your classes - No Advance Payment</p></div></div>
 <div class="container"><div class="box">
-<h3 style="color:#0d5c3f; font-weight:800; text-align:center;">Book Your FREE Trial Class</h3>
+<h3 style="color:#111; font-weight:900; text-align:center;">Book Your FREE Trial Class</h3>
 <p style="text-align:center; font-size:14px; color:#666;">Form bharein, hum aapko WhatsApp pe confirm karenge.</p>
 <br>
-<a href="PASTE_YOUR_GOOGLE_FORM_LINK_HERE" target="_blank" class="btn-green">📝 Fill Admission Form - Google Form</a>
+<a href="PASTE_YOUR_GOOGLE_FORM_LINK_HERE" target="_blank" class="btn-outline">📝 Fill Admission Form - Google Form</a>
 <p style="text-align:center; font-size:12px; color:#888; margin-top:8px;">Google Form bharne se aapka data hamari Sheet me save ho jayega.</p>
 <div class="divider">OR</div>
 <label>Student Name</label><input type="text" id="name" placeholder="Student Name">
@@ -43,12 +58,11 @@ input,select{width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; bord
 <label>Course</label>
 <select id="course"><option>Nazra Quran</option><option>Hifz-e-Quran</option><option>Tajweed</option><option>Arabic Language</option></select>
 <label>Preferred Time</label><input type="text" id="time" placeholder="e.g. 7:00 PM">
-<button class="btn-green" onclick="send()">Submit Admission on WhatsApp</button>
 <br>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, I Want To Book FREE Trial Class" target="_blank" class="btn-gold">💬 Or Message on WhatsApp</a>
+<button class="btn-black" onclick="send()">Submit Admission on WhatsApp</button>
 <p style="text-align:center; font-size:13px; color:#777; margin-top:12px;">Your details will be sent securely via WhatsApp to the Academy.<br>Fees: Nazra Rs 1,200 | Hifz Rs 2,000 | Tajweed Rs 1,500 | Arabic Rs 2,000</p>
 </div></div>
-<div class="text-center pb-4"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p></div>
+<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>info@daralquran.com</p></div>
 <a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
 <script>
 function send(){
@@ -61,6 +75,8 @@ if(!n){ alert("Please enter Student Name"); return; }
 var msg="Assalam-o-Alaikum, New Admission%0AName: "+n+"%0AParent: "+p+"%0ACountry: "+c+"%0ACourse: "+co+"%0ATime: "+t;
 window.open("https://wa.me/923211718781?text="+msg,"_blank");
 }
+function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
+if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
 </script>
 </body>
 </html>
