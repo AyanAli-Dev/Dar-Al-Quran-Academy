@@ -6,19 +6,37 @@
 <title>Admission - Dar Al-Quran Academy</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <style>
-body{background:#f6f8f5; font-family:Arial;}
+body{background:#f6f8f5; font-family:Arial; overflow-x:hidden;}
 .topbar{background:#0d5c3f; color:white; padding:12px 0;}
 .topbar a{color:white; text-decoration:none; margin-right:18px; font-weight:bold;}
-.hero{background:#0d5c3f; color:white; padding:40px 0; text-align:center;}
+.hero{background:linear-gradient(135deg,#0d5c3f,#12805a); color:white; padding:45px 0; text-align:center;}
 .box{background:white; border-radius:16px; padding:30px; box-shadow:0 4px 16px rgba(0,0,0,.07); max-width:600px; margin:30px auto;}
-input,select{width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; border-radius:10px;}
-.btn-green{background:#0d5c3f; color:white; padding:12px; width:100%; border:none; border-radius:30px; font-weight:700; font-size:16px;}
+input,select{width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; border-radius:10px; font-size:15px;}
+.btn-green{background:#0d5c3f; color:white; padding:14px; width:100%; border:none; border-radius:30px; font-weight:700; font-size:16px; display:block; text-align:center; text-decoration:none;}
+.btn-green:hover{background:#0a4a33; color:white;}
+.btn-gold{background:#c89b3c; color:white; padding:14px; width:100%; border:none; border-radius:30px; font-weight:700; font-size:16px; display:block; text-align:center; text-decoration:none;}
+.btn-gold:hover{background:#b8892e; color:white;}
+.divider{text-align:center; margin:18px 0; color:#888; font-size:14px; position:relative;}
+.divider:before,.divider:after{content:""; display:inline-block; width:35%; height:1px; background:#ddd; vertical-align:middle; margin:0 8px;}
+.whatsapp-float{position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999;}
+.whatsapp-float:hover{background:#1eb85a; color:white; transform:scale(1.1);}
+@media(max-width:768px){
+ .topbar a{margin-right:12px; font-size:14px;}
+ .box{padding:20px; margin:20px 12px;}
+ .hero{padding:35px 15px;}
+}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="container"><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="admin.html">Admin</a></div></div>
-<div class="hero"><div class="container"><h1>Admission Form</h1><p>Fill the form to start your classes</p></div></div>
+<div class="topbar"><div class="container"><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a></div></div>
+<div class="hero"><div class="container"><h1 style="font-weight:800;">Admission Form</h1><p>3 Days FREE Trial Class - Fill the form to start your classes</p></div></div>
 <div class="container"><div class="box">
+<h3 style="color:#0d5c3f; font-weight:800; text-align:center;">Book Your FREE Trial Class</h3>
+<p style="text-align:center; font-size:14px; color:#666;">Form bharein, hum aapko WhatsApp pe confirm karenge.</p>
+<br>
+<a href="PASTE_YOUR_GOOGLE_FORM_LINK_HERE" target="_blank" class="btn-green">📝 Fill Admission Form - Google Form</a>
+<p style="text-align:center; font-size:12px; color:#888; margin-top:8px;">Google Form bharne se aapka data hamari Sheet me save ho jayega.</p>
+<div class="divider">OR</div>
 <label>Student Name</label><input type="text" id="name" placeholder="Student Name">
 <label>Parent / Guardian Name</label><input type="text" id="parent" placeholder="Parent Name">
 <label>Country</label><input type="text" id="country" placeholder="Country">
@@ -26,8 +44,12 @@ input,select{width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; bord
 <select id="course"><option>Nazra Quran</option><option>Hifz-e-Quran</option><option>Tajweed</option><option>Arabic Language</option></select>
 <label>Preferred Time</label><input type="text" id="time" placeholder="e.g. 7:00 PM">
 <button class="btn-green" onclick="send()">Submit Admission on WhatsApp</button>
-<p style="text-align:center; font-size:13px; color:#777; margin-top:12px;">Your details will be sent securely via WhatsApp to the Academy.</p>
+<br>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, I Want To Book FREE Trial Class" target="_blank" class="btn-gold">💬 Or Message on WhatsApp</a>
+<p style="text-align:center; font-size:13px; color:#777; margin-top:12px;">Your details will be sent securely via WhatsApp to the Academy.<br>Fees: Nazra Rs 1,200 | Hifz Rs 2,000 | Tajweed Rs 1,500 | Arabic Rs 2,000</p>
 </div></div>
+<div class="text-center pb-4"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p></div>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
 <script>
 function send(){
 var n=document.getElementById('name').value;
@@ -35,6 +57,7 @@ var p=document.getElementById('parent').value;
 var c=document.getElementById('country').value;
 var co=document.getElementById('course').value;
 var t=document.getElementById('time').value;
+if(!n){ alert("Please enter Student Name"); return; }
 var msg="Assalam-o-Alaikum, New Admission%0AName: "+n+"%0AParent: "+p+"%0ACountry: "+c+"%0ACourse: "+co+"%0ATime: "+t;
 window.open("https://wa.me/923211718781?text="+msg,"_blank");
 }
