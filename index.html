@@ -10,6 +10,8 @@ if(localStorage.getItem('theme')=='dark'){ document.documentElement.classList.ad
 </script>
 <style>
 *{ box-sizing:border-box; }
+html, body{ overflow-x:hidden !important; max-width:100%; }
+.topbar .container > div:last-child{ display:flex; flex-wrap:wrap; align-items:center; }
 body{ background:#FAF7F0; font-family: Arial, sans-serif; overflow-x:hidden; color:#1a1a1a; margin:0; }
 .topbar{ background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100; border-bottom:1px solid #222; }
 .topbar a{ color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px; }
