@@ -17,7 +17,6 @@ body{ background:#FAF7F0; font-family: Arial, sans-serif; overflow-x:hidden; col
 .topbar a{ color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px; }
 .topbar a:hover{ opacity:.7; }
 .logo{ font-weight:900; font-size:17px; letter-spacing:.2px; }
-/* MAKKAH HERO - FIXED */
 .hero{ background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg'); background-size:cover; background-position:center; background-repeat:no-repeat; color:white; padding:90px 0 70px; text-align:center; position:relative; overflow:hidden; border-radius:0 0 28px 28px; }
 .hero h1{ font-size:48px; font-weight:900; line-height:1.15; animation:fadeDown .8s ease; text-shadow:0 2px 20px rgba(0,0,0,.6); }
 .hero p{ font-size:17px; color:#eee; animation:fadeUp 1s ease; text-shadow:0 1px 10px rgba(0,0,0,.6); }
@@ -49,12 +48,12 @@ body{ background:#FAF7F0; font-family: Arial, sans-serif; overflow-x:hidden; col
 .feature-box h5{ font-weight:900; margin-top:10px; }
 .timing-box{ background:#FAF7F0; padding:16px; border-radius:12px; font-size:14px; line-height:1.9; color:#111; border:1px solid #EDE6D9; }
 .review-card{ background:#ffffff; border:1px solid #EDE6D9; border-radius:18px; padding:24px; height:100%; box-shadow:0 6px 20px rgba(0,0,0,.03); }
-/* CTA BOX BHI MAKKAH WALA */
 .cta-box{ background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg'); background-size:cover; background-position:center; color:#fff; border-radius:20px; padding:36px 24px; text-align:center; }
 .footer{ background:#111111; color:white; padding:36px 0; margin-top:60px; text-align:center; border-radius:28px 28px 0 0; }
 .footer a{ color:#fff; text-decoration:none; }
-.whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
-.whatsapp-float:hover{ background:#1eb85a; color:white; transform:scale(1.1); }
+.whatsapp-float{ position:fixed; bottom:20px; right:20px; width:60px; height:60px; z-index:999; }
+.whatsapp-float img{ width:60px; height:60px; }
+.whatsapp-float:hover{ transform:scale(1.1); }
 .hero-btns{ display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin-top:18px; }
 .theme-btn{ background:white; color:black; border:none; padding:6px 14px; border-radius:20px; font-weight:800; cursor:pointer; font-size:14px; margin-left:2px; }
 .reveal{ opacity:0; transform:translateY(22px); transition:all .7s ease; }
@@ -92,7 +91,6 @@ body.dark-mode .cta-box .btn-outline{ background:transparent !important; color:#
 </style>
 </head>
 <body>
-
 <div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between">
 <div class="logo">Dar Al-Quran Academy</div>
 <div>
@@ -100,7 +98,6 @@ body.dark-mode .cta-box .btn-outline{ background:transparent !important; color:#
 <button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button>
 </div>
 </div></div>
-
 <div class="hero"><div class="container">
 <div class="smoke smoke1"></div><div class="smoke smoke2"></div><div class="smoke smoke3"></div>
 <span class="hero-badge">1 to 1 Online Quran Classes • Kids & Adults</span>
@@ -111,14 +108,12 @@ body.dark-mode .cta-box .btn-outline{ background:transparent !important; color:#
 <a href="quran.html" class="btn-outline" style="border-color:#fff; color:#fff;">Quran Shareef</a>
 </div>
 </div></div>
-
 <div class="container"><div class="stats-bar"><div class="row text-center g-3">
 <div class="col-6 col-md-3"><div class="stat-num">128+</div><div class="stat-label">Active Students</div></div>
 <div class="col-6 col-md-3"><div class="stat-num">7</div><div class="stat-label">Qualified Teachers</div></div>
 <div class="col-6 col-md-3"><div class="stat-num">10+</div><div class="stat-label">Countries</div></div>
 <div class="col-6 col-md-3"><div class="stat-num">4.9 ★</div><div class="stat-label">Parent Rating</div></div>
 </div></div></div>
-
 <div class="container section reveal">
 <h2 class="section-title">About Dar Al-Quran Academy</h2>
 <p class="section-sub">Quran seekhna ab aasan, ghar baithe, apne time pe.</p>
@@ -127,7 +122,6 @@ body.dark-mode .cta-box .btn-outline{ background:transparent !important; color:#
 <div class="mt-3"><a href="teachers.html" class="btn-black">Meet Our Teachers</a></div>
 </div></div>
 </div>
-
 <div class="container section reveal">
 <h2 class="section-title">Our Courses</h2>
 <p class="section-sub">Har course ke liye alag teacher, alag timing</p>
@@ -138,7 +132,6 @@ body.dark-mode .cta-box .btn-outline{ background:transparent !important; color:#
 <div class="col-md-3 col-6"><div class="course-card"><div class="course-icon">✍</div><h4>Arabic Language</h4><p style="color:#666; font-size:14px;">Learn Arabic to understand Quran</p><div class="price">Rs 2,000 <small>/ month</small></div><a href="courses.html#arabic" class="btn-black" style="padding:10px 22px; font-size:14px;">View Course</a></div></div>
 </div>
 </div>
-
 <div class="container section reveal">
 <h2 class="section-title">Why Choose Us?</h2>
 <p class="section-sub">Bachon ke liye safe, parents ke liye easy</p>
@@ -151,14 +144,12 @@ body.dark-mode .cta-box .btn-outline{ background:transparent !important; color:#
 <div class="col-md-4 col-6"><div class="feature-box"><div style="font-size:26px;">👩🏫</div><h5>Girls - Female Only</h5><p style="color:#666; font-size:14px;">Girls aur ladies ke liye sirf female teacher.</p></div></div>
 </div>
 </div>
-
 <div class="container section reveal">
 <div class="row g-4">
 <div class="col-md-6"><div class="p-4 bg-white rounded" style="border:1px solid #EDE6D9;"><h3 style="font-weight:900;">Class Schedule</h3><div class="timing-box"><b>Mon - Sat | 30 Min Class | Sunday Chutti</b><br><b>4:00 - 4:30</b> - Slot 1 - Nazra / Hifz<br><b>4:30 - 5:00</b> - Slot 2 - Nazra / Tajweed<br><b>5:00 - 5:30</b> - Slot 3 - Hifz / Arabic<br><b>5:30 - 6:00</b> - Slot 4 - Tajweed / Nazra<br><b>6:00 - 10:00</b> - Baaki Slots - Apna Time Choose Karo<br><b>USA / Canada:</b> 9 AM - 5 PM USA Time - Ustadha Hafsa Ali</div><p style="font-size:14px; margin-top:10px; color:#666;">Har bache ki class uske apne time pe hogi. 2 bache ek time pe nahi honge.</p></div></div>
 <div class="col-md-6"><div class="p-4 bg-white rounded" style="border:1px solid #EDE6D9;"><h3 style="font-weight:900;">Quran Shareef Parhna Hai?</h3><p style="color:#666;">Tilawat, Tarjuma aur Tafseer ke liye Quran wala page kholein. Har Surah alag se di gayi hai.</p><br><div class="d-flex flex-wrap gap-2"><a href="quran.html" class="btn-black">Quran Shareef Kholein</a><a href="books.html" class="btn-black" style="background:#fff; color:#111;">Books Library</a></div><br><p style="font-size:14px; color:#666;">Payment: JazzCash | Easypaisa | Bank Transfer<br>Fee Baad Me, Pehle FREE Trial</p></div></div>
 </div>
 </div>
-
 <div class="container section reveal">
 <h2 class="section-title">What Parents Say</h2>
 <p class="section-sub">Hamare students aur parents ka feedback</p>
@@ -168,14 +159,11 @@ body.dark-mode .cta-box .btn-outline{ background:transparent !important; color:#
 <div class="col-md-4"><div class="review-card"><p style="font-size:18px;">★★★★★</p><p>"USA se class le rahe hain, time bilkul hamare hisab se hai. Hifz me bohat achi tarakki hai, Alhamdulillah."</p><p><b>- Usman, USA</b><br><span style="font-size:13px; color:#888;">Hifz-e-Quran Student</span></p></div></div>
 </div>
 </div>
-
 <div class="container section reveal">
 <div class="cta-box"><h2 style="font-weight:900;">Book Your 3 Days FREE Trial Class</h2><p style="color:#ddd;">Admission Form bharein, hum aapko WhatsApp pe trial class confirm karenge.</p><br><div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;"><a href="admission.html" class="btn-white">Book FREE Trial Class</a><a href="faq.html" class="btn-outline" style="border-color:#fff; color:#fff;">Common Questions</a></div></div>
 </div>
-
 <div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>2026 Dar Al-Quran Academy - All Rights Reserved | info@daralquran.com</p><p><a href="teachers.html">Teachers</a> • <a href="courses.html">Courses</a> • <a href="books.html">Books</a> • <a href="faq.html">FAQ</a> • <a href="certificate.html">Certificate</a></p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
-
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"></a>
 <script>
 function toggleTheme(){
  var b=document.body, h=document.documentElement;
