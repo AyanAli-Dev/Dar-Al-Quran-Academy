@@ -7,77 +7,94 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <script>if(localStorage.getItem('theme')=='dark'){document.documentElement.classList.add('dark-mode');}</script>
 <style>
-body{background:#FAF7F0; font-family:Arial; overflow-x:hidden; color:#1a1a1a;}
-.topbar{background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100;}
-.topbar a{color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px;}
-.logo{font-weight:900;}
-.hero{background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg'); background-size:cover; background-position:center; background-repeat:no-repeat; color:white; padding:80px 0 60px; text-align:center; border-radius:0 0 28px 28px;}
-.hero h1{font-weight:900; font-size:36px; text-shadow:0 2px 20px rgba(0,0,0,.6);}
-.hero p{color:#eee; text-shadow:0 1px 10px rgba(0,0,0,.6);}
-.hero-badge{display:inline-block; background:#FAF7F0; color:#111; padding:7px 16px; border-radius:30px; font-weight:800; font-size:13px; margin-bottom:14px;}
-.box{background:#ffffff; border:1px solid #EDE6D9; border-radius:18px; padding:30px; box-shadow:0 6px 20px rgba(0,0,0,.03); max-width:600px; margin:30px auto;}
-input,select{width:100%; padding:12px; margin:8px 0; border:1px solid #ddd; border-radius:10px; font-size:15px; background:#fff; color:#111;}
-input:focus,select:focus{outline:none; border-color:#111;}
-label{font-weight:700; font-size:14px; margin-top:6px; display:block;}
-.btn-black{background:#111111; color:white; padding:14px; width:100%; border:1px solid #111; border-radius:30px; font-weight:700; font-size:16px; display:block; text-align:center; text-decoration:none; cursor:pointer;}
-.btn-black:hover{background:#000; color:white;}
-.btn-outline{background:#fff; color:#111; padding:14px; width:100%; border:1.5px solid #111; border-radius:30px; font-weight:700; font-size:16px; display:block; text-align:center; text-decoration:none;}
-.btn-outline:hover{background:#111; color:#fff;}
-.divider{text-align:center; margin:18px 0; color:#888; font-size:14px; position:relative;}
-.divider:before,.divider:after{content:""; display:inline-block; width:35%; height:1px; background:#EDE6D9; vertical-align:middle; margin:0 8px;}
-.footer{background:#111111; color:#fff; padding:26px 0; margin-top:30px; text-align:center; border-radius:28px 28px 0 0;}
-.whatsapp-float{position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999;}
-.whatsapp-float:hover{background:#1eb85a; color:white; transform:scale(1.1);}
-.theme-btn{background:#fff; color:#000; border:none; padding:6px 14px; border-radius:20px; font-weight:800; cursor:pointer; font-size:14px; margin-left:2px;}
-body.dark-mode{background:#000!important; color:#fff!important;}
-body.dark-mode .hero{background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg')!important; background-size:cover!important; background-position:center!important;}
-body.dark-mode .box{background:#111!important; color:#fff!important; border-color:#333;}
-body.dark-mode input,body.dark-mode select{background:#1a1a1a!important; color:#fff!important; border-color:#333;}
-body.dark-mode .btn-black{background:#fff!important; color:#000!important;}
-body.dark-mode .btn-outline{background:transparent!important; color:#fff!important; border-color:#fff!important;}
-@media(max-width:768px){
- .topbar a{margin-right:11px; font-size:13px;}
- .box{padding:20px; margin:20px 12px;}
- .hero{padding:60px 15px 50px;}
- .theme-btn{margin-top:6px; display:inline-block;}
-}
+body{background:#FAF7F0;font-family:Arial;color:#1a1a1a}
+.topbar{background:#111;color:#fff;padding:12px 0;position:sticky;top:0;z-index:100}
+.topbar a{color:#fff;text-decoration:none;margin-right:18px;font-weight:bold;font-size:14px}
+.logo{font-weight:900}
+.hero{background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg');background-size:cover;background-position:center;color:#fff;padding:80px 0 60px;text-align:center;border-radius:0 0 28px 28px}
+.hero h1{font-weight:900;font-size:36px}
+.hero-badge{display:inline-block;background:#FAF7F0;color:#111;padding:7px 16px;border-radius:30px;font-weight:800;font-size:13px;margin-bottom:14px}
+.box{background:#fff;border:1px solid #EDE6D9;border-radius:16px;padding:28px;max-width:600px;margin:30px auto;box-shadow:0 6px 20px rgba(0,0,0,.03)}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px;background:#fff}
+label{font-weight:700;font-size:14px}
+.btn-black{background:#111;color:#fff;padding:13px;width:100%;border:1px solid #111;border-radius:30px;font-weight:800;cursor:pointer}
+.btn-green{background:#25D366;color:#fff;padding:13px;width:100%;border:none;border-radius:30px;font-weight:800;cursor:pointer;margin-top:10px}
+.note{background:#FFF8E1;border:1px solid #D4AF37;border-radius:12px;padding:14px;font-size:14px;text-align:center;margin-bottom:16px}
+.footer{background:#111;color:#fff;padding:24px 0;text-align:center;margin-top:30px;border-radius:28px 28px 0 0}
+.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:999}
+.theme-btn{background:#fff;color:#000;border:none;padding:6px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:14px}
+body.dark-mode{background:#000!important;color:#fff!important}
+body.dark-mode .box{background:#111!important;border-color:#333;color:#fff!important}
+body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:#1a1a1a!important;color:#fff!important;border-color:#333}
+@media(max-width:768px){.topbar a{margin-right:11px;font-size:13px}.hero{padding:60px 15px 50px}.hero h1{font-size:30px}}
 </style>
 </head>
 <body>
 <div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div class="logo">Dar Al-Quran Academy</div><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button></div></div></div>
-<div class="hero"><div class="container"><span class="hero-badge">3 Days FREE Trial Class</span><h1>Admission Form</h1><p>Fill the form to start your classes - No Advance Payment</p></div></div>
+
+<div class="hero"><div class="container"><span class="hero-badge">3 Days FREE Trial Class</span><h1>Admission Form</h1><p>Form bharain, hum WhatsApp pe rabta karenge</p></div></div>
+
 <div class="container"><div class="box">
-<h3 style="color:#111; font-weight:900; text-align:center;">Book Your FREE Trial Class</h3>
-<p style="text-align:center; font-size:14px; color:#666;">Form bharein, hum aapko WhatsApp pe confirm karenge.</p>
-<br>
-<a href="PASTE_YOUR_GOOGLE_FORM_LINK_HERE" target="_blank" class="btn-outline">📝 Fill Admission Form - Google Form</a>
-<p style="text-align:center; font-size:12px; color:#888; margin-top:8px;">Google Form bharne se aapka data hamari Sheet me save ho jayega.</p>
-<div class="divider">OR</div>
-<label>Student Name</label><input type="text" id="name" placeholder="Student Name">
-<label>Parent / Guardian Name</label><input type="text" id="parent" placeholder="Parent Name">
-<label>Country</label><input type="text" id="country" placeholder="Country">
-<label>Course</label>
-<select id="course"><option>Nazra Quran</option><option>Hifz-e-Quran</option><option>Tajweed</option><option>Arabic Language</option></select>
-<label>Preferred Time</label><input type="text" id="time" placeholder="e.g. 7:00 PM">
-<br>
-<button class="btn-black" onclick="send()">Submit Admission on WhatsApp</button>
-<p style="text-align:center; font-size:13px; color:#777; margin-top:12px;">Your details will be sent securely via WhatsApp to the Academy.<br>Fees: Nazra Rs 1,200 | Hifz Rs 2,000 | Tajweed Rs 1,500 | Arabic Rs 2,000</p>
+<h3 style="font-weight:900;text-align:center">📝 Fill Admission Form</h3>
+<div class="note">Form bharne se aapka data <b>WhatsApp</b> pe hamare paas aa jayega. Koi 404 error nahi ayega.</div>
+
+<label>Student Name</label>
+<input id="aName" placeholder="Student Name">
+
+<label>Parent / Guardian Name</label>
+<input id="aParent" placeholder="Parent Name">
+
+<label>WhatsApp Number</label>
+<input id="aPhone" placeholder="03xx-xxxxxxx">
+
+<label>Age</label>
+<input id="aAge" type="number" placeholder="Age">
+
+<label>Course Select Karain</label>
+<select id="aCourse">
+<option>Nazra Quran - Rs 1,200/month</option>
+<option>Hifz-e-Quran - Rs 2,000/month</option>
+<option>Tajweed - Rs 1,500/month</option>
+<option>Arabic Language - Rs 2,000/month</option>
+</select>
+
+<label>Teacher Preference</label>
+<select id="aTeacher">
+<option>Male Teacher</option>
+<option>Female Teacher</option>
+<option>Any Teacher</option>
+</select>
+
+<label>Message (Optional)</label>
+<textarea id="aMsg" rows="2" placeholder="Kuch batana hai to likhain..."></textarea>
+
+<button class="btn-black" onclick="sendAdmission()">Submit Admission Form</button>
+<button class="btn-green" onclick="window.open('https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai','_blank')">💬 Direct WhatsApp Pe Baat Karain</button>
+
+<p style="text-align:center;color:#777;font-size:13px;margin-top:14px">3 Days FREE Trial Class • Koi Advance Fee Nahi</p>
 </div></div>
-<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>info@daralquran.com</p></div>
+
+<div class="footer"><p><b>Dar Al-Quran Academy</b> | info@daralquran.com | WhatsApp: 0321-1718781</p></div>
 <a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+
 <script>
-function send(){
-var n=document.getElementById('name').value;
-var p=document.getElementById('parent').value;
-var c=document.getElementById('country').value;
-var co=document.getElementById('course').value;
-var t=document.getElementById('time').value;
-if(!n){ alert("Please enter Student Name"); return; }
-var msg="Assalam-o-Alaikum, New Admission%0AName: "+n+"%0AParent: "+p+"%0ACountry: "+c+"%0ACourse: "+co+"%0ATime: "+t;
-window.open("https://wa.me/923211718781?text="+msg,"_blank");
+function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark')}else{btn.innerText='● Dark';localStorage.setItem('theme','light')}}
+if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light'}
+
+function sendAdmission(){
+var n=document.getElementById('aName').value.trim();
+var p=document.getElementById('aParent').value.trim();
+var ph=document.getElementById('aPhone').value.trim();
+var age=document.getElementById('aAge').value.trim();
+var c=document.getElementById('aCourse').value;
+var t=document.getElementById('aTeacher').value;
+var m=document.getElementById('aMsg').value.trim();
+if(!n){alert('Pehle Student Name likhein');return;}
+if(!ph){alert('Pehle WhatsApp Number likhein');return;}
+var text="Assalam-o-Alaikum, New Admission Form%0A%0AStudent Name: "+encodeURIComponent(n)+"%0AParent Name: "+encodeURIComponent(p)+"%0AWhatsApp: "+encodeURIComponent(ph)+"%0AAge: "+encodeURIComponent(age)+"%0ACourse: "+encodeURIComponent(c)+"%0ATeacher: "+encodeURIComponent(t)+"%0AMessage: "+encodeURIComponent(m);
+window.open("https://wa.me/923211718781?text="+text,"_blank");
+alert('Form ready hai! WhatsApp khul gaya hai, wahan Send dabain.');
 }
-function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
-if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
 </script>
 </body>
 </html>
