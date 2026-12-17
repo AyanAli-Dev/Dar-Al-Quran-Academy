@@ -14,12 +14,10 @@ body{background:#FAF7F0;font-family:Arial;color:#1a1a1a}
 .hero{background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg');background-size:cover;background-position:center;color:#fff;padding:80px 0 60px;text-align:center;border-radius:0 0 28px 28px}
 .hero h1{font-weight:900;font-size:36px}
 .hero-badge{display:inline-block;background:#FAF7F0;color:#111;padding:7px 16px;border-radius:30px;font-weight:800;font-size:13px;margin-bottom:14px}
-.box{background:#fff;border:1px solid #EDE6D9;border-radius:16px;padding:28px;max-width:600px;margin:30px auto;box-shadow:0 6px 20px rgba(0,0,0,.03)}
-input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px;background:#fff}
+.box{background:#fff;border:1px solid #EDE6D9;border-radius:16px;padding:32px;max-width:600px;margin:30px auto;box-shadow:0 6px 20px rgba(0,0,0,.03)}
+input,select,textarea{width:100%;padding:12px;margin:8px 0 14px;border:1px solid #ddd;border-radius:10px;background:#fff}
 label{font-weight:700;font-size:14px}
-.btn-black{background:#111;color:#fff;padding:13px;width:100%;border:1px solid #111;border-radius:30px;font-weight:800;cursor:pointer}
-.btn-green{background:#25D366;color:#fff;padding:13px;width:100%;border:none;border-radius:30px;font-weight:800;cursor:pointer;margin-top:10px}
-.note{background:#FFF8E1;border:1px solid #D4AF37;border-radius:12px;padding:14px;font-size:14px;text-align:center;margin-bottom:16px}
+.btn-black{background:#111;color:#fff;padding:14px;width:100%;border:1px solid #111;border-radius:30px;font-weight:800;cursor:pointer}
 .footer{background:#111;color:#fff;padding:24px 0;text-align:center;margin-top:30px;border-radius:28px 28px 0 0}
 .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:999}
 .theme-btn{background:#fff;color:#000;border:none;padding:6px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:14px}
@@ -32,25 +30,24 @@ body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:#1
 <body>
 <div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div class="logo">Dar Al-Quran Academy</div><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button></div></div></div>
 
-<div class="hero"><div class="container"><span class="hero-badge">3 Days FREE Trial Class</span><h1>Admission Form</h1><p>Form bharain, hum WhatsApp pe rabta karenge</p></div></div>
+<div class="hero"><div class="container"><span class="hero-badge">3 Days FREE Trial Class</span><h1>Admission Form</h1><p>Fill the form below to apply for admission</p></div></div>
 
 <div class="container"><div class="box">
-<h3 style="font-weight:900;text-align:center">📝 Fill Admission Form</h3>
-<div class="note">Form bharne se aapka data <b>WhatsApp</b> pe hamare paas aa jayega. Koi 404 error nahi ayega.</div>
+<h3 style="font-weight:900;text-align:center;margin-bottom:22px">Admission Form</h3>
 
 <label>Student Name</label>
-<input id="aName" placeholder="Student Name">
+<input id="aName" placeholder="Enter Student Name">
 
 <label>Parent / Guardian Name</label>
-<input id="aParent" placeholder="Parent Name">
+<input id="aParent" placeholder="Enter Parent Name">
 
 <label>WhatsApp Number</label>
 <input id="aPhone" placeholder="03xx-xxxxxxx">
 
 <label>Age</label>
-<input id="aAge" type="number" placeholder="Age">
+<input id="aAge" type="number" placeholder="Enter Age">
 
-<label>Course Select Karain</label>
+<label>Select Course</label>
 <select id="aCourse">
 <option>Nazra Quran - Rs 1,200/month</option>
 <option>Hifz-e-Quran - Rs 2,000/month</option>
@@ -66,12 +63,10 @@ body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:#1
 </select>
 
 <label>Message (Optional)</label>
-<textarea id="aMsg" rows="2" placeholder="Kuch batana hai to likhain..."></textarea>
+<textarea id="aMsg" rows="2" placeholder="Write your message..."></textarea>
 
-<button class="btn-black" onclick="sendAdmission()">Submit Admission Form</button>
-<button class="btn-green" onclick="window.open('https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai','_blank')">💬 Direct WhatsApp Pe Baat Karain</button>
-
-<p style="text-align:center;color:#777;font-size:13px;margin-top:14px">3 Days FREE Trial Class • Koi Advance Fee Nahi</p>
+<button class="btn-black" onclick="sendAdmission()">Submit Application</button>
+<p style="text-align:center;color:#777;font-size:13px;margin-top:16px">3 Days FREE Trial Class • No Advance Fee</p>
 </div></div>
 
 <div class="footer"><p><b>Dar Al-Quran Academy</b> | info@daralquran.com | WhatsApp: 0321-1718781</p></div>
@@ -89,11 +84,10 @@ var age=document.getElementById('aAge').value.trim();
 var c=document.getElementById('aCourse').value;
 var t=document.getElementById('aTeacher').value;
 var m=document.getElementById('aMsg').value.trim();
-if(!n){alert('Pehle Student Name likhein');return;}
-if(!ph){alert('Pehle WhatsApp Number likhein');return;}
-var text="Assalam-o-Alaikum, New Admission Form%0A%0AStudent Name: "+encodeURIComponent(n)+"%0AParent Name: "+encodeURIComponent(p)+"%0AWhatsApp: "+encodeURIComponent(ph)+"%0AAge: "+encodeURIComponent(age)+"%0ACourse: "+encodeURIComponent(c)+"%0ATeacher: "+encodeURIComponent(t)+"%0AMessage: "+encodeURIComponent(m);
+if(!n){alert('Please enter Student Name');return;}
+if(!ph){alert('Please enter WhatsApp Number');return;}
+var text="Assalam-o-Alaikum, New Admission Application%0A%0AStudent Name: "+encodeURIComponent(n)+"%0AParent Name: "+encodeURIComponent(p)+"%0AWhatsApp: "+encodeURIComponent(ph)+"%0AAge: "+encodeURIComponent(age)+"%0ACourse: "+encodeURIComponent(c)+"%0ATeacher: "+encodeURIComponent(t)+"%0AMessage: "+encodeURIComponent(m);
 window.open("https://wa.me/923211718781?text="+text,"_blank");
-alert('Form ready hai! WhatsApp khul gaya hai, wahan Send dabain.');
 }
 </script>
 </body>
