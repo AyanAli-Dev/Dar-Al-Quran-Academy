@@ -8,6 +8,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
 <script>if(localStorage.getItem('theme')=='dark'){document.documentElement.classList.add('dark-mode');}</script>
 <style>
+html,body{overflow-x:hidden!important;max-width:100%}
+.topbar .container>div:last-child{display:flex;flex-wrap:wrap;align-items:center}
 body{background:#FAF7F0;font-family:Arial;color:#1a1a1a}
 .topbar{background:#111;color:#fff;padding:12px 0;position:sticky;top:0;z-index:100}
 .topbar a{color:#fff;text-decoration:none;margin-right:18px;font-weight:bold;font-size:14px}
@@ -43,7 +45,8 @@ label{font-weight:700;font-size:14px}
 .sig{border-top:1.5px solid #111;padding-top:6px;min-width:170px;font-weight:800;font-size:14px;color:#111}
 .sig small{display:block;font-weight:400;color:#777;font-size:12px}
 .footer{background:#111;color:#fff;padding:24px 0;text-align:center;margin-top:30px;border-radius:28px 28px 0 0}
-.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:999}
+.whatsapp-float{position:fixed;bottom:20px;right:20px;width:60px;height:60px;z-index:999}
+.whatsapp-float img{width:60px;height:60px}
 .theme-btn{background:#fff;color:#000;border:none;padding:6px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:14px}
 body.dark-mode{background:#000!important;color:#fff!important}
 body.dark-mode .box{background:#111!important;border-color:#333;color:#fff!important}
@@ -86,7 +89,7 @@ body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 </div></div></div></div>
 
 <div class="footer"><p><b>Dar Al-Quran Academy</b> | info@daralquran.com</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"></a>
 <script>
 function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark')}else{btn.innerText='● Dark';localStorage.setItem('theme','light')}}
 if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light'}
