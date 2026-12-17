@@ -70,6 +70,9 @@ body.dark-mode .footer{ background:#000000 !important; border-top:1px solid #333
 body.dark-mode .btn-black, body.dark-mode .btn-outline{ background:#ffffff !important; color:#000000 !important; border-color:#fff; }
 body.dark-mode .cta-box{ background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg') !important; background-size:cover !important; background-position:center !important; border:1px solid #333; }
 body.dark-mode .theme-btn{ background:#ffffff !important; color:#000000 !important; }
+body.dark-mode .price{ color:#ffffff !important; }
+body.dark-mode .price small{ color:#bbbbbb !important; }
+body.dark-mode .cta-box .btn-outline{ background:transparent !important; color:#ffffff !important; border-color:#ffffff !important; }
 @keyframes fadeUp{ from{ opacity:0; transform:translateY(20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes fadeDown{ from{ opacity:0; transform:translateY(-20px);} to{ opacity:1; transform:translateY(0);} }
 @keyframes smokeUp{ 0%{ transform:translateY(0) scale(1); opacity:0;} 30%{ opacity:.8;} 100%{ transform:translateY(-220px) scale(1.8); opacity:0;} }
@@ -159,4 +162,32 @@ body.dark-mode .theme-btn{ background:#ffffff !important; color:#000000 !importa
 <p class="section-sub">Hamare students aur parents ka feedback</p>
 <div class="row g-4">
 <div class="col-md-4"><div class="review-card"><p style="font-size:18px;">★★★★★</p><p>"Mere bete ne 3 mahine me Nazra khatam kar liya. Teacher bohat acha parhate hain, har roz report bhi dete hain."</p><p><b>- Ahmed, Karachi</b><br><span style="font-size:13px; color:#888;">Nazra Quran Student</span></p></div></div>
-<div class="col-md-4"><div class="review-card"><p style="font-size:18px;">★★★★★</p><p>"Beti ke liye Female Teacher chahiye thi, Ustadha Fatima ne bohat pyar se parhaya. Ab beti khud shauq se class leti hai."</p><p><b>- Fatima, Lahore</b><br>
+<div class="col-md-4"><div class="review-card"><p style="font-size:18px;">★★★★★</p><p>"Beti ke liye Female Teacher chahiye thi, Ustadha Fatima ne bohat pyar se parhaya. Ab beti khud shauq se class leti hai."</p><p><b>- Fatima, Lahore</b><br><span style="font-size:13px; color:#888;">Parent - Tajweed Course</span></p></div></div>
+<div class="col-md-4"><div class="review-card"><p style="font-size:18px;">★★★★★</p><p>"USA se class le rahe hain, time bilkul hamare hisab se hai. Hifz me bohat achi tarakki hai, Alhamdulillah."</p><p><b>- Usman, USA</b><br><span style="font-size:13px; color:#888;">Hifz-e-Quran Student</span></p></div></div>
+</div>
+</div>
+
+<div class="container section reveal">
+<div class="cta-box"><h2 style="font-weight:900;">Book Your 3 Days FREE Trial Class</h2><p style="color:#ddd;">Admission Form bharein, hum aapko WhatsApp pe trial class confirm karenge.</p><br><div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;"><a href="admission.html" class="btn-white">Book FREE Trial Class</a><a href="faq.html" class="btn-outline" style="border-color:#fff; color:#fff;">Common Questions</a></div></div>
+</div>
+
+<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online, Anywhere in the World</p><p>2026 Dar Al-Quran Academy - All Rights Reserved | info@daralquran.com</p><p><a href="teachers.html">Teachers</a> • <a href="courses.html">Courses</a> • <a href="books.html">Books</a> • <a href="faq.html">FAQ</a> • <a href="certificate.html">Certificate</a></p></div>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+
+<script>
+function toggleTheme(){
+ var b=document.body, h=document.documentElement;
+ b.classList.toggle('dark-mode'); h.classList.toggle('dark-mode');
+ var btn=document.getElementById('themeBtn');
+ if(b.classList.contains('dark-mode')){ btn.innerText='○ Light'; localStorage.setItem('theme','dark'); }
+ else{ btn.innerText='● Dark'; localStorage.setItem('theme','light'); }
+}
+if(localStorage.getItem('theme')=='dark'){
+ document.body.classList.add('dark-mode'); document.documentElement.classList.add('dark-mode');
+ var tb=document.getElementById('themeBtn'); if(tb) tb.innerText='○ Light';
+}
+var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } }) },{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
