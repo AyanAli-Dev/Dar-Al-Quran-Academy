@@ -16,10 +16,9 @@ body{background:#FAF7F0;font-family:Arial;color:#1a1a1a;overflow-x:hidden}
 .hero{background:linear-gradient(rgba(0,0,0,.68),rgba(0,0,0,.68)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg');background-size:cover;background-position:center;color:#fff;padding:80px 0 60px;text-align:center;border-radius:0 0 28px 28px}
 .hero h1{font-weight:900;font-size:42px}
 .hero-badge{display:inline-block;background:#FAF7F0;color:#111;padding:7px 16px;border-radius:30px;font-weight:800;font-size:13px;margin-bottom:14px}
-.surah-card{background:#fff;border:1px solid #EDE6D9;border-radius:14px;padding:18px;text-align:center;height:100%;transition:.3s}
+.surah-card{background:#fff;border:1px solid #EDE6D9;border-radius:14px;padding:18px;text-align:center;height:100%;transition:.3s;display:block;text-decoration:none}
 .surah-card:hover{transform:translateY(-5px);box-shadow:0 12px 25px rgba(0,0,0,.09)}
 .surah-card h5{font-weight:900;color:#111}
-.btn-black{background:#111;color:#fff;padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
 .btn-white{background:#fff;color:#000;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
 .footer{background:#111;color:#fff;padding:26px 0;margin-top:40px;text-align:center;border-radius:28px 28px 0 0}
 .whatsapp-float{position:fixed;bottom:20px;right:20px;width:60px;height:60px;z-index:999}
@@ -29,7 +28,6 @@ body.dark-mode{background:#000!important;color:#fff!important}
 body.dark-mode .surah-card{background:#111!important;border-color:#333}
 body.dark-mode .surah-card h5{color:#fff!important}
 body.dark-mode .surah-card p{color:#ccc!important}
-body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 @media(max-width:768px){.topbar a{margin-right:11px;font-size:13px}.hero h1{font-size:30px}}
 </style>
 </head>
@@ -37,14 +35,14 @@ body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 <div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div class="logo">Dar Al-Quran Academy</div><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button></div></div></div>
 <div class="hero"><div class="container"><span class="hero-badge">30 Paray • 114 Surah</span><h1>Quran Shareef</h1><p>Tilawat, Tarjuma aur Tafseer ke liye</p><p style="font-size:14px">Neeche kisi bhi Surah pe click karein - Poori Surah khul jayegi</p><a href="admission.html" class="btn-white">Book 3 Days FREE Trial</a></div></div>
 <div class="container py-4"><div class="row g-3">
-<div class="col-md-3 col-6"><div class="surah-card"><h5>1. Surah Fatiha</h5><p style="color:#666">7 Ayat - Makki</p><a href="https://quran.com/1" target="_blank" class="btn-black">Parho</a></div></div>
-<div class="col-md-3 col-6"><div class="surah-card"><h5>2. Surah Baqarah</h5><p style="color:#666">286 Ayat - Madani</p><a href="https://quran.com/2" target="_blank" class="btn-black">Parho</a></div></div>
-<div class="col-md-3 col-6"><div class="surah-card"><h5>36. Surah Yasin</h5><p style="color:#666">83 Ayat - Makki</p><a href="https://quran.com/36" target="_blank" class="btn-black">Parho</a></div></div>
-<div class="col-md-3 col-6"><div class="surah-card"><h5>67. Surah Mulk</h5><p style="color:#666">30 Ayat - Makki</p><a href="https://quran.com/67" target="_blank" class="btn-black">Parho</a></div></div>
-<div class="col-md-3 col-6"><div class="surah-card"><h5>55. Surah Rahman</h5><p style="color:#666">78 Ayat - Makki</p><a href="https://quran.com/55" target="_blank" class="btn-black">Parho</a></div></div>
-<div class="col-md-3 col-6"><div class="surah-card"><h5>78. Surah Naba</h5><p style="color:#666">40 Ayat - Makki</p><a href="https://quran.com/78" target="_blank" class="btn-black">Parho</a></div></div>
-<div class="col-md-3 col-6"><div class="surah-card"><h5>112. Surah Ikhlas</h5><p style="color:#666">4 Ayat - Makki</p><a href="https://quran.com/112" target="_blank" class="btn-black">Parho</a></div></div>
-<div class="col-md-3 col-6"><div class="surah-card"><h5>114. Surah Naas</h5><p style="color:#666">6 Ayat - Makki</p><a href="https://quran.com/an-nas" target="_blank" class="btn-black">Parho</a></div></div>
+<div class="col-md-3 col-6"><a href="https://quran.com/1" target="_blank" class="surah-card"><h5>1. Surah Fatiha</h5><p style="color:#666">7 Ayat - Makki</p></a></div>
+<div class="col-md-3 col-6"><a href="https://quran.com/2" target="_blank" class="surah-card"><h5>2. Surah Baqarah</h5><p style="color:#666">286 Ayat - Madani</p></a></div>
+<div class="col-md-3 col-6"><a href="https://quran.com/36" target="_blank" class="surah-card"><h5>36. Surah Yasin</h5><p style="color:#666">83 Ayat - Makki</p></a></div>
+<div class="col-md-3 col-6"><a href="https://quran.com/67" target="_blank" class="surah-card"><h5>67. Surah Mulk</h5><p style="color:#666">30 Ayat - Makki</p></a></div>
+<div class="col-md-3 col-6"><a href="https://quran.com/55" target="_blank" class="surah-card"><h5>55. Surah Rahman</h5><p style="color:#666">78 Ayat - Makki</p></a></div>
+<div class="col-md-3 col-6"><a href="https://quran.com/78" target="_blank" class="surah-card"><h5>78. Surah Naba</h5><p style="color:#666">40 Ayat - Makki</p></a></div>
+<div class="col-md-3 col-6"><a href="https://quran.com/112" target="_blank" class="surah-card"><h5>112. Surah Ikhlas</h5><p style="color:#666">4 Ayat - Makki</p></a></div>
+<div class="col-md-3 col-6"><a href="https://quran.com/an-nas" target="_blank" class="surah-card"><h5>114. Surah Naas</h5><p style="color:#666">6 Ayat - Makki</p></a></div>
 </div></div>
 <div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com</p></div>
 <a href="https://wa.me/923211718781" class="whatsapp-float" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"></a>
