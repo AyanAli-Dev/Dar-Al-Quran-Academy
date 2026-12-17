@@ -34,6 +34,9 @@ Dar Al-Quran Academy provides online Quran learning with qualified teachers. Stu
 - CSS
 - JavaScript
 - Bootstrap
+- PHP
+- Laravel
+- MySQL
 
 ## Contact
 
