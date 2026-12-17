@@ -29,11 +29,16 @@ body{background:#FAF7F0;font-family:Arial;color:#1a1a1a;overflow-x:hidden}
 .footer{background:#111;color:#fff;padding:26px 0;margin-top:40px;text-align:center;border-radius:28px 28px 0 0}
 .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:999}
 .theme-btn{background:#fff;color:#000;border:none;padding:6px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:14px}
+html.dark-mode, html.dark-mode body{background:#000000 !important;color:#fff !important}
 body.dark-mode{background:#000!important;color:#fff!important}
+body.dark-mode .topbar{background:#000!important;border-bottom:1px solid #333}
 body.dark-mode .hero{background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg')!important;background-size:cover!important;background-position:center!important}
 body.dark-mode .surah-card,body.dark-mode .reader{background:#111!important;color:#fff!important;border-color:#333}
 body.dark-mode .surah-card h5{color:#fff!important}
+body.dark-mode .surah-card p{color:#ccc!important}
 body.dark-mode .btn-black{background:#fff!important;color:#000!important}
+body.dark-mode .theme-btn{background:#fff!important;color:#000!important}
+body.dark-mode .footer{background:#000!important;border-top:1px solid #333}
 @media(max-width:768px){.topbar a{margin-right:11px;font-size:13px}.hero h1{font-size:30px}.arabic{font-size:22px}.hero{padding:60px 15px 50px}}
 </style>
 </head>
@@ -46,4 +51,22 @@ body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(2,this)"><h5>2. Surah Baqarah</h5><p style="color:#666">286 Ayat - Madani</p><button class="btn-black">Parho</button></div></div>
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(36,this)"><h5>36. Surah Yasin</h5><p style="color:#666">83 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(67,this)"><h5>67. Surah Mulk</h5><p style="color:#666">30 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
-<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(55,this)"><h5>55. Surah Rahman</h5
+<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(55,this)"><h5>55. Surah Rahman</h5><p style="color:#666">78 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
+<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(78,this)"><h5>78. Surah Naba</h5><p style="color:#666">40 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
+<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(112,this)"><h5>112. Surah Ikhlas</h5><p style="color:#666">4 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
+<div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(114,this)"><h5>114. Surah Naas</h5><p style="color:#666">6 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
+</div>
+
+<div id="readerBox" class="reader mt-4" style="display:none">
+<h4 id="readerTitle" style="font-weight:900">Surah Fatiha</h4>
+<p id="readerMeta" style="color:#666;font-size:14px"></p>
+<div id="readerArabic" class="arabic"></div>
+<p id="readerUrdu" style="margin-top:16px;color:#444"></p>
+</div>
+</div>
+
+<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com</p></div>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+<script>
+var surahs={
+1:{name:"Surah Fatiha",meta:"7 Ayat - Makki",arabic:"بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ﴿١﴾ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾ الرَّحْمَٰنِ الرَّحِيمِ ﴿٣﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦
