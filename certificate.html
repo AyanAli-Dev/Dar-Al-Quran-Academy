@@ -31,6 +31,7 @@ body.dark-mode .box{background:#111!important;border-color:#333;color:#fff!impor
 body.dark-mode input,body.dark-mode select{background:#1a1a1a!important;color:#fff!important;border-color:#333}
 body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 @media(max-width:768px){.topbar a{margin-right:11px;font-size:13px}.hero{padding:60px 15px 50px}.hero h1{font-size:30px}}
+@media print{body *{visibility:hidden}#certArea,#certArea *{visibility:visible}#certArea{position:absolute;left:0;top:0;width:100%;display:block!important}}
 </style>
 </head>
 <body>
@@ -42,9 +43,31 @@ body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 <label>Student Name</label><input id="sName" placeholder="Student Name">
 <label>Course</label><select id="sCourse"><option>Nazra Quran</option><option>Hifz-e-Quran</option><option>Tajweed</option><option>Arabic Language</option></select>
 <label>Teacher Name</label><input id="tName" placeholder="Teacher Name">
+<label>Date</label><input id="sDate" type="date">
 <button class="btn-black" onclick="makeCert()">Generate Certificate</button>
 </div>
-<div id="certArea" style="display:none"><div class="cert"><p style="letter-spacing:3px;font-weight:800">DAR AL-QURAN ACADEMY</p><h2 style="font-weight:900">Certificate of Completion</h2><p>This is to certify that</p><h3 id="cName" style="font-weight:900"></h3><p>has successfully completed</p><h4 id="cCourse" style="font-weight:800"></h4><p style="margin-top:20px">Teacher Signature: <b id="cTeacher"></b> &nbsp; | &nbsp; Super Admin: <b>Ayan Ali</b></p><p style="font-size:12px;color:#666">Certificate Issued by Admin Only - Dar Al-Quran Academy</p><button class="btn-black" style="width:auto;padding:10px 24px" onclick="window.print()">Print Certificate</button></div></div>
+<div id="certArea" style="display:none"><div class="cert"><p style="letter-spacing:3px;font-weight:800">DAR AL-QURAN ACADEMY</p><h2 style="font-weight:900">Certificate of Completion</h2><p>This is to certify that</p><h3 id="cName" style="font-weight:900"></h3><p>has successfully completed</p><h4 id="cCourse" style="font-weight:800"></h4><p style="margin-top:10px">Date: <b id="cDate"></b></p><p style="margin-top:20px">Teacher Signature: <b id="cTeacher"></b> &nbsp; | &nbsp; Super Admin: <b>Ayan Ali</b></p><p style="font-size:12px;color:#666">Certificate Issued by Admin Only - Dar Al-Quran Academy</p><button class="btn-black" style="width:auto;padding:10px 24px" onclick="window.print()">Print Certificate</button></div></div>
 </div>
 <div class="footer"><p><b>Dar Al-Quran Academy</b> | info@daralquran.com</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Ala
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+<script>
+function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark')}else{btn.innerText='● Dark';localStorage.setItem('theme','light')}}
+if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light'}
+function makeCert(){
+var n=document.getElementById('sName').value.trim();
+var c=document.getElementById('sCourse').value;
+var t=document.getElementById('tName').value.trim();
+var d=document.getElementById('sDate').value;
+if(!n){alert('Pehle Student Name likhein');return;}
+if(!t){alert('Pehle Teacher Name likhein');return;}
+document.getElementById('cName').innerText=n;
+document.getElementById('cCourse').innerText=c;
+document.getElementById('cTeacher').innerText=t;
+document.getElementById('cDate').innerText=d ? d : new Date().toLocaleDateString();
+var area=document.getElementById('certArea');
+area.style.display='block';
+area.scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
