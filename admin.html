@@ -9,6 +9,8 @@
 if(localStorage.getItem('theme')=='dark'){ document.documentElement.classList.add('dark-mode'); }
 </script>
 <style>
+html,body{overflow-x:hidden!important;max-width:100%}
+.topbar .container>div:last-child{display:flex;flex-wrap:wrap;align-items:center}
 body{ background:#FAF7F0; font-family:Arial, sans-serif; margin:0; color:#1a1a1a; }
 .topbar{ background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100; border-bottom:1px solid #222; }
 .topbar a{ color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px; }
@@ -32,8 +34,8 @@ body{ background:#FAF7F0; font-family:Arial, sans-serif; margin:0; color:#1a1a1a
 .trial-box p{ color:#d9d9d9; }
 .footer{ background:#111111; color:white; padding:26px 0; margin-top:40px; text-align:center; font-size:14px; border-radius:28px 28px 0 0; }
 .footer a{ color:#fff; text-decoration:none; }
-.whatsapp-float{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999; }
-.whatsapp-float:hover{ background:#1eb85a; color:white; transform:scale(1.1); }
+.whatsapp-float{ position:fixed; bottom:20px; right:20px; width:60px; height:60px; z-index:999; }
+.whatsapp-float img{ width:60px; height:60px; }
 .theme-btn{ background:white; color:black; border:none; padding:6px 14px; border-radius:20px; font-weight:800; cursor:pointer; font-size:14px; margin-left:2px; }
 html.dark-mode, html.dark-mode body{ background:#000000 !important; color:#fff !important; }
 body.dark-mode{ background:#000000 !important; color:#fff !important; }
@@ -55,7 +57,6 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 </style>
 </head>
 <body>
-
 <div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between">
 <div class="logo">Dar Al-Quran Academy</div>
 <div>
@@ -63,11 +64,8 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 <button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button>
 </div>
 </div></div>
-
 <div class="hero-mini"><div class="container"><h2>Admin Dashboard</h2><p>Welcome Back, <b>Ayan Ali</b> - Super Admin</p></div></div>
-
 <div class="container py-4">
-
 <div class="header">
 <div>
 <h2 style="margin:0; color:#111; font-weight:900;">Admin Dashboard</h2>
@@ -77,14 +75,12 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 <input type="text" id="searchInput" onkeyup="searchTable()" class="search" placeholder="Search student by name...">
 </div>
 </div>
-
 <div class="row g-3 mt-3">
 <div class="col-md-3 col-6"><div class="card-box"><div class="label">Total Students</div><div class="num">128</div><div style="color:#666; font-size:13px;">12 New This Month</div></div></div>
 <div class="col-md-3 col-6"><div class="card-box"><div class="label">Total Teachers</div><div class="num">7</div><div style="color:#666; font-size:13px;">3 Male - 4 Female</div></div></div>
 <div class="col-md-3 col-6"><div class="card-box"><div class="label">Trial Classes</div><div class="num">18</div><div style="color:#666; font-size:13px;">3 Days Trial Class</div></div></div>
 <div class="col-md-3 col-6"><div class="card-box"><div class="label">Monthly Income</div><div class="num">Rs 1,85,000</div><div style="color:#666; font-size:13px;">This Month</div></div></div>
 </div>
-
 <div class="row g-3 mt-3">
 <div class="col-md-8">
 <div class="table-box">
@@ -93,10 +89,10 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 <table class="table" id="studentTable">
 <thead><tr><th>Student</th><th>Course</th><th>Teacher</th><th>Status</th></tr></thead>
 <tbody>
-<tr><td><b>【entity-Ahmed Khan¦canonical_name=Ahmed Khan】</b><br><span style="font-size:12px; color:#888;">Karachi</span></td><td>Nazra Quran</td><td>Qari Ahmad</td><td><span class="badge-black">Active</span></td></tr>
+<tr><td><b>Ahmed Khan</b><br><span style="font-size:12px; color:#888;">Karachi</span></td><td>Nazra Quran</td><td>Qari Ahmad</td><td><span class="badge-black">Active</span></td></tr>
 <tr><td><b>Fatima Noor</b><br><span style="font-size:12px; color:#888;">Lahore</span></td><td>Tajweed</td><td>Ustadha Fatima</td><td><span class="badge-black">Active</span></td></tr>
 <tr><td><b>Usman Ali</b><br><span style="font-size:12px; color:#888;">USA</span></td><td>Hifz-e-Quran</td><td>Qari Usman</td><td><span class="badge-grey">Trial</span></td></tr>
-<tr><td><b>【entity-Ayesha Siddiqui¦canonical_name=Ayesha Siddiqui】</b><br><span style="font-size:12px; color:#888;">Islamabad</span></td><td>Arabic</td><td>Ustadha Ayesha</td><td><span class="badge-black">Active</span></td></tr>
+<tr><td><b>Ayesha Siddiqui</b><br><span style="font-size:12px; color:#888;">Islamabad</span></td><td>Arabic</td><td>Ustadha Ayesha</td><td><span class="badge-black">Active</span></td></tr>
 <tr><td><b>Bilal Ahmed</b><br><span style="font-size:12px; color:#888;">Karachi</span></td><td>Nazra Quran</td><td>Qari Ahmad</td><td><span class="badge-black">Active</span></td></tr>
 </tbody>
 </table>
@@ -105,24 +101,4 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 <div class="col-md-4">
 <div class="trial-box">
 <h4 style="font-weight:900;">Trial Classes</h4>
-<p>3 Days Trial Class</p>
-<p style="font-size:14px;">Naye students ke liye 3 din ki trial class. Trial ke baad admission confirm hota hai.</p>
-<a href="admission.html" class="btn-black" style="background:#fff;color:#111;">Book Trial</a>
-</div>
-<div class="card-box mt-3">
-<h5 style="font-weight:900;">Quick Links</h5>
-<p style="font-size:14px;"><a href="certificate.html" style="color:#111;">Certificate Issue Karein</a><br><a href="teachers.html" style="color:#111;">Teachers Dekhein</a><br><a href="admission.html" style="color:#111;">New Admission</a></p>
-</div>
-</div>
-</div>
-</div>
-
-<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com | Admin - Ayan Ali</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
-<script>
-function searchTable(){var v=document.getElementById('searchInput').value.toLowerCase();var rows=document.querySelectorAll('#studentTable tbody tr');rows.forEach(function(r){r.style.display=r.innerText.toLowerCase().includes(v)?'':'none';});}
-function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
-if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
-</script>
-</body>
-</html>
+<p>
