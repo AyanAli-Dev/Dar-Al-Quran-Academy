@@ -9,6 +9,8 @@
 if(localStorage.getItem('theme')=='dark'){ document.documentElement.classList.add('dark-mode'); }
 </script>
 <style>
+html,body{overflow-x:hidden!important;max-width:100%}
+.topbar .container>div:first-child{display:flex;flex-wrap:wrap;align-items:center}
 body{background:#FAF7F0; font-family:Arial; overflow-x:hidden; color:#1a1a1a;}
 .topbar{background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100;}
 .topbar a{color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px;}
@@ -78,16 +80,4 @@ body.dark-mode .book-help p{ color:#ccc !important; }
 <div class="col-md-3"><div class="card2"><span class="tag">NIKAH</span><h5 class="mt-2">Nikah - Marriage in Islam</h5><p>Nikah ke ahkam, haqooq aur sunnat tareeqa.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Marriage_in_Islam" target="_blank">Read Now</a></div></div>
 <div class="col-md-3"><div class="card2"><span class="tag">TALAQ</span><h5 class="mt-2">Talaq - Divorce Rules</h5><p>Talaq ke ahkam aur iddat ke masail.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Divorce_in_Islam" target="_blank">Read Now</a></div></div>
 <div class="col-md-3"><div class="card2"><span class="tag">KUFU</span><h5 class="mt-2">Kufu - Compatibility</h5><p>Rishtay me barabari aur kufu ka matlab.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Kafa%27a" target="_blank">Read Now</a></div></div>
-<div class="col-md-3"><div class="card2"><span class="tag">FAMILY</span><h5 class="mt-2">Huqooq - Rights in Islam</h5><p>Maa Baap, Biwi, Bachon ke haqooq.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Islamic_family_law" target="_blank">Read Now</a></div></div>
-</div>
-
-<div class="book-help text-center mt-5 p-4" style="background:#fff;border:1px solid #EDE6D9;border-radius:16px"><h3 style="font-weight:900">Koi Book Chahiye?</h3><p style="color:#666">WhatsApp pe book ka naam bhejein, hum link bhej denge.</p><a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Book Chahiye" target="_blank" class="btn-read" style="max-width:300px;margin:auto">WhatsApp Pe Book Mangwayein</a></div>
-</div>
-<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
-<script>
-function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
-if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
-</script>
-</body>
-</html>
+<div class="col-md-3"><div class="card2"><span class="tag">FAMILY</span><h5 class="mt-2">Huqooq - Rights in Islam</h5><p>Maa Baap, Biwi, Bachon ke haqooq.</p>
