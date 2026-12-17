@@ -37,11 +37,8 @@ label{font-weight:700;font-size:14px}
 .info-row b{color:#111}
 .hadith{margin-top:18px;font-size:13px;color:#555;font-style:italic;border-top:1px dashed #D4AF37;padding-top:12px}
 .hadith b{color:#0B2A4A;font-style:normal}
-/* --- SIRF YE 2 CHEEZEIN SAHI KI HAIN --- */
-/* 1. MASHALLAH BOX - ab sab andar rahega */
 .seal{width:116px;height:116px;box-sizing:border-box;padding:14px 10px;border:2px solid #D4AF37;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:16px auto 0;color:#9A7B0A;font-weight:900;font-size:9px;line-height:1.4;letter-spacing:.3px;text-align:center;background:radial-gradient(circle,#FFF8D6,#F5E6A8);box-shadow:0 0 0 4px #FFFEF8,0 0 0 5px #D4AF37}
 .seal span{display:block;white-space:nowrap}
-/* 2. SIGN - hath se likha hua */
 .sig-sign{font-family:'Great Vibes',cursive;font-size:38px;color:#0B2A4A;line-height:1;margin-bottom:0;transform:rotate(-3deg);min-height:42px}
 .sig-row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:22px;text-align:center}
 .sig{border-top:1.5px solid #111;padding-top:6px;min-width:170px;font-weight:800;font-size:14px;color:#111}
@@ -67,7 +64,6 @@ body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 <label>Student Name</label><input id="sName" placeholder="Student Name">
 <label>Course</label><select id="sCourse"><option>Nazra Quran</option><option>Hifz-e-Quran</option><option>Tajweed</option><option>Arabic Language</option></select>
 <label>Teacher Name</label><input id="tName" placeholder="Teacher Name">
-<label>Teacher Signature</label><input id="tSign" placeholder="Jaise: Qari Ahmad">
 <label>Date</label><input id="sDate" type="date">
 <button class="btn-black" onclick="makeCert()">Generate Certificate</button>
 </div>
@@ -85,7 +81,7 @@ body.dark-mode .btn-black{background:#fff!important;color:#000!important}
 <div class="info-row"><span>Completion Date: <b id="cDate">—</b></span><span>Certificate No: <b id="cNo">DAQ-2026-001</b></span><span>Teacher: <b id="cTeacherTop">—</b></span></div>
 <div class="seal"><span>★</span><span>MASHALLAH</span><span>WELL DONE</span><span>KEEP LEARNING</span><span>QURAN</span></div>
 <div class="sig-row">
-<div><div class="sig-sign" id="cTeacherSign">Qari Ahmad</div><div class="sig"><span id="cTeacher">Teacher Name</span><small>Teacher Signature</small></div></div>
+<div><div class="sig-sign" id="cTeacherSign">Teacher Name</div><div class="sig"><span id="cTeacher">Teacher Name</span><small>Teacher Signature</small></div></div>
 <div><div class="sig-sign" style="transform:rotate(2deg)">Ayan Ali</div><div class="sig">Ayan Ali<small>Super Admin • Certificate Issued by Admin Only</small></div></div>
 </div>
 <p class="hadith">“The best among you are those who learn the Qur'an and teach it.”<br><b>— Sahih al-Bukhari</b></p>
@@ -102,14 +98,13 @@ function makeCert(){
 var n=document.getElementById('sName').value.trim();
 var c=document.getElementById('sCourse').value;
 var t=document.getElementById('tName').value.trim();
-var ts=document.getElementById('tSign').value.trim();
 var d=document.getElementById('sDate').value;
 if(!n){alert('Pehle Student Name likhein');return;}
 if(!t){alert('Pehle Teacher Name likhein');return;}
 document.getElementById('cName').innerText=n;
 document.getElementById('cCourse').innerText=c.toUpperCase();
 document.getElementById('cTeacher').innerText=t;
-document.getElementById('cTeacherSign').innerText=ts ? ts : t;
+document.getElementById('cTeacherSign').innerText=t;
 document.getElementById('cTeacherTop').innerText=t;
 document.getElementById('cDate').innerText=d ? d : new Date().toLocaleDateString();
 var no='DAQ-2026-'+String(Math.floor(100+Math.random()*900));
