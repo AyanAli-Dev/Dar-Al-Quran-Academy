@@ -24,29 +24,24 @@ body{background:#FAF7F0;font-family:Arial;color:#1a1a1a;overflow-x:hidden}
 .surah-card.active p{color:#ccc!important}
 .surah-card h5{font-weight:900;color:#111}
 .btn-black{background:#111;color:#fff;padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;border:1px solid #111;cursor:pointer}
-.btn-black:hover{background:#000;color:#fff}
 .btn-white{background:#fff;color:#000;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
 .reader{background:#fff;border:1px solid #EDE6D9;border-radius:14px;padding:22px;box-shadow:0 6px 20px rgba(0,0,0,.03)}
 .arabic{font-size:26px;line-height:2.1;text-align:right;direction:rtl}
 .footer{background:#111;color:#fff;padding:26px 0;margin-top:40px;text-align:center;border-radius:28px 28px 0 0}
 .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:999}
 .theme-btn{background:#fff;color:#000;border:none;padding:6px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:14px}
-html.dark-mode, html.dark-mode body{background:#000000 !important;color:#fff !important}
 body.dark-mode{background:#000!important;color:#fff!important}
 body.dark-mode .topbar{background:#000!important;border-bottom:1px solid #333}
-body.dark-mode .hero{background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),url('https://binjavedumrahservice.lovable.app/assets/hero-makkah-DApBz6Gc.jpg')!important;background-size:cover!important;background-position:center!important}
 body.dark-mode .surah-card,body.dark-mode .reader{background:#111!important;color:#fff!important;border-color:#333}
 body.dark-mode .surah-card h5{color:#fff!important}
-body.dark-mode .surah-card p{color:#ccc!important}
 body.dark-mode .btn-black{background:#fff!important;color:#000!important}
-body.dark-mode .theme-btn{background:#fff!important;color:#000!important}
 body.dark-mode .footer{background:#000!important;border-top:1px solid #333}
 @media(max-width:768px){.topbar a{margin-right:11px;font-size:13px}.hero h1{font-size:30px}.arabic{font-size:22px}.hero{padding:60px 15px 50px}}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div class="logo">Dar Al-Quran Academy</div><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">● Dark</button></div></div></div>
-<div class="hero"><div class="container"><span class="hero-badge">30 Paray • 114 Surah</span><h1>Quran Shareef</h1><p>Tilawat, Tarjuma aur Tafseer ke liye</p><p style="font-size:14px">Neeche kisi bhi Surah pe click karein - Surah isi page pe khul jayegi</p><div style="margin-top:16px"><a href="admission.html" class="btn-white">Book 3 Days FREE Trial</a></div></div></div>
+<div class="topbar"><div class="container d-flex flex-wrap align-items-center justify-content-between"><div class="logo">Dar Al-Quran Academy</div><div><a href="index.html">Home</a><a href="teachers.html">Teachers</a><a href="courses.html">Courses</a><a href="quran.html">Quran</a><a href="books.html">Books</a><a href="admission.html">Admission</a><a href="faq.html">FAQ</a><a href="admin.html">Admin</a><a href="certificate.html">Certificate</a><button onclick="toggleTheme()" id="themeBtn" class="theme-btn">Dark</button></div></div></div>
+<div class="hero"><div class="container"><span class="hero-badge">30 Paray - 114 Surah</span><h1>Quran Shareef</h1><p>Tilawat, Tarjuma aur Tafseer ke liye</p><p style="font-size:14px">Neeche kisi bhi Surah pe click karein - Surah isi page pe khul jayegi</p><div style="margin-top:16px"><a href="admission.html" class="btn-white">Book 3 Days FREE Trial</a></div></div></div>
 <div class="container py-4">
 <div class="row g-3">
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(1,this)"><h5>1. Surah Fatiha</h5><p style="color:#666">7 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
@@ -58,7 +53,6 @@ body.dark-mode .footer{background:#000!important;border-top:1px solid #333}
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(112,this)"><h5>112. Surah Ikhlas</h5><p style="color:#666">4 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
 <div class="col-md-3 col-6"><div class="surah-card" onclick="openSurah(114,this)"><h5>114. Surah Naas</h5><p style="color:#666">6 Ayat - Makki</p><button class="btn-black">Parho</button></div></div>
 </div>
-
 <div id="readerBox" class="reader mt-4" style="display:none">
 <h4 id="readerTitle" style="font-weight:900">Surah Fatiha</h4>
 <p id="readerMeta" style="color:#666;font-size:14px"></p>
@@ -66,23 +60,34 @@ body.dark-mode .footer{background:#000!important;border-top:1px solid #333}
 <p id="readerUrdu" style="margin-top:16px;color:#444"></p>
 </div>
 </div>
-
 <div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+<a href="https://wa.me/923211718781" class="whatsapp-float" target="_blank">Chat</a>
 <script>
 var surahs={
-1:{name:"Surah Fatiha",meta:"7 Ayat - Makki",arabic:"بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ﴿١﴾ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾ الرَّحْمَٰنِ الرَّحِيمِ ﴿٣﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦﴾ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٧﴾",urdu:"Allah ke naam se shuru jo bara meharban, nihayat reham wala hai. Tamam tareefain Allah ke liye hain jo tamam jahanon ka Rab hai."},
-2:{name:"Surah Baqarah",meta:"286 Ayat - Madani",arabic:"الم ﴿١﴾ ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ ﴿٢﴾",urdu:"Alif Laam Meem. Ye wo Kitab hai jis me koi shak nahi, parhezgaron ke liye hidayat hai."},
-36:{name:"Surah Yasin",meta:"83 Ayat - Makki",arabic:"يس ﴿١﴾ وَالْقُرْآنِ الْحَكِيمِ ﴿٢﴾",urdu:"Yaa Seen. Hikmat walay Quran ki qasam."},
-67:{name:"Surah Mulk",meta:"30 Ayat - Makki",arabic:"تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ ۖ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ﴿١﴾",urdu:"Bari barkat wala hai wo jis ke haath me badshahi hai, aur wo har cheez par qudrat rakhta hai."},
-55:{name:"Surah Rahman",meta:"78 Ayat - Makki",arabic:"الرَّحْمَٰنُ ﴿١﴾ عَلَّمَ الْقُرْآنَ ﴿٢﴾",urdu:"Rehman ne Quran sikhaya."},
-78:{name:"Surah Naba",meta:"40 Ayat - Makki",arabic:"عَمَّ يَتَسَاءَلُونَ ﴿١﴾ عَنِ النَّبَإِ الْعَظِيمِ ﴿٢﴾",urdu:"Ye log kis cheez ke baare me pooch rahe hain? Us bari khabar ke baare me."},
-112:{name:"Surah Ikhlas",meta:"4 Ayat - Makki",arabic:"قُلْ هُوَ اللَّهُ أَحَدٌ ﴿١﴾ اللَّهُ الصَّمَدُ ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٣﴾ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴿٤﴾",urdu:"Keh dijiye, wo Allah aik hai. Allah be-niyaz hai. Na us ne kisi ko jana, na wo jana gaya. Aur koi us ke barabar nahi."},
-114:{name:"Surah Naas",meta:"6 Ayat - Makki",arabic:"قُلْ أَعُوذُ بِرَبِّ النَّاسِ ﴿١﴾ مَلِكِ النَّاسِ ﴿٢﴾ إِلَٰهِ النَّاسِ ﴿٣﴾ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ﴿٤﴾ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ﴿٥﴾ مِنَ الْجِنَّةِ وَالنَّاسِ ﴿٦﴾",urdu:"Keh dijiye, main logon ke Rab ki panah mangta hun, logon ke Badshah ki, logon ke Ma'bood ki, waswasa dalne walay ke shar se."}
+1:{name:"Surah Fatiha",meta:"7 Ayat - Makki",arabic:"بسم الله الرحمن الرحيم (1) الحمد لله رب العالمين (2) الرحمن الرحيم (3) مالك يوم الدين (4) اياك نعبد واياك نستعين (5) اهدنا الصراط المستقيم (6) صراط الذين انعمت عليهم غير المغضوب عليهم ولا الضالين (7)",urdu:"Allah ke naam se shuru jo bara meharban, nihayat reham wala hai."},
+2:{name:"Surah Baqarah",meta:"286 Ayat - Madani",arabic:"الم (1) ذلك الكتاب لا ريب فيه هدى للمتقين (2)",urdu:"Alif Laam Meem. Ye wo Kitab hai jis me koi shak nahi."},
+36:{name:"Surah Yasin",meta:"83 Ayat - Makki",arabic:"يس (1) والقران الحكيم (2)",urdu:"Yaa Seen. Hikmat walay Quran ki qasam."},
+67:{name:"Surah Mulk",meta:"30 Ayat - Makki",arabic:"تبارك الذي بيده الملك وهو على كل شيء قدير (1)",urdu:"Bari barkat wala hai wo jis ke haath me badshahi hai."},
+55:{name:"Surah Rahman",meta:"78 Ayat - Makki",arabic:"الرحمن (1) علم القران (2)",urdu:"Rehman ne Quran sikhaya."},
+78:{name:"Surah Naba",meta:"40 Ayat - Makki",arabic:"عم يتساءلون (1) عن النبا العظيم (2)",urdu:"Ye log kis cheez ke baare me pooch rahe hain?"},
+112:{name:"Surah Ikhlas",meta:"4 Ayat - Makki",arabic:"قل هو الله احد (1) الله الصمد (2) لم يلد ولم يولد (3) ولم يكن له كفوا احد (4)",urdu:"Keh dijiye, wo Allah aik hai."},
+114:{name:"Surah Naas",meta:"6 Ayat - Makki",arabic:"قل اعوذ برب الناس (1) ملك الناس (2) اله الناس (3) من شر الوسواس الخناس (4) الذي يوسوس في صدور الناس (5) من الجنة والناس (6)",urdu:"Keh dijiye, main logon ke Rab ki panah mangta hun."}
 };
 function openSurah(n,el){
 var s=surahs[n];if(!s)return;
-document.querySelectorAll('.surah-card').forEach(function(c){c.classList.remove('active')});
+var cards=document.querySelectorAll('.surah-card');
+for(var i=0;i<cards.length;i++){cards[i].classList.remove('active');}
 if(el)el.classList.add('active');
 document.getElementById('readerTitle').innerText=s.name;
-document.getElement
+document.getElementById('readerMeta').innerText=s.meta;
+document.getElementById('readerArabic').innerText=s.arabic;
+document.getElementById('readerUrdu').innerText=s.urdu;
+var box=document.getElementById('readerBox');
+box.style.display='block';
+box.scrollIntoView({behavior:'smooth'});
+}
+function toggleTheme(){var b=document.body;b.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='Light';localStorage.setItem('theme','dark');}else{btn.innerText='Dark';localStorage.setItem('theme','light');}}
+if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='Light';}
+</script>
+</body>
+</html>
