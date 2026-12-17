@@ -101,4 +101,23 @@ body.dark-mode .theme-btn{ background:#fff !important; color:#000 !important; }
 <div class="col-md-4">
 <div class="trial-box">
 <h4 style="font-weight:900;">Trial Classes</h4>
-<p>
+<p>3 Days Trial Class</p>
+<p style="font-size:14px;">Naye students ke liye 3 din ki trial class. Trial ke baad admission confirm hota hai.</p>
+<a href="admission.html" class="btn-black" style="background:#fff;color:#111;">Book Trial</a>
+</div>
+<div class="card-box mt-3">
+<h5 style="font-weight:900;">Quick Links</h5>
+<p style="font-size:14px;"><a href="certificate.html" style="color:#111;">Certificate Issue Karein</a><br><a href="teachers.html" style="color:#111;">Teachers Dekhein</a><br><a href="admission.html" style="color:#111;">New Admission</a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com | Admin - Ayan Ali</p></div>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"></a>
+<script>
+function searchTable(){var v=document.getElementById('searchInput').value.toLowerCase();var rows=document.querySelectorAll('#studentTable tbody tr');rows.forEach(function(r){r.style.display=r.innerText.toLowerCase().includes(v)?'':'none';});}
+function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
+if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
+</script>
+</body>
+</html>
