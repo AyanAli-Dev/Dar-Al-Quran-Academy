@@ -21,7 +21,8 @@ input,select,textarea{width:100%;padding:12px;margin:8px 0 14px;border:1px solid
 label{font-weight:700;font-size:14px}
 .btn-black{background:#111;color:#fff;padding:14px;width:100%;border:1px solid #111;border-radius:30px;font-weight:800;cursor:pointer}
 .footer{background:#111;color:#fff;padding:24px 0;text-align:center;margin-top:30px;border-radius:28px 28px 0 0}
-.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:999}
+.whatsapp-float{position:fixed;bottom:20px;right:20px;width:60px;height:60px;z-index:999}
+.whatsapp-float img{width:60px;height:60px}
 .theme-btn{background:#fff;color:#000;border:none;padding:6px 14px;border-radius:20px;font-weight:800;cursor:pointer;font-size:14px}
 body.dark-mode{background:#000!important;color:#fff!important}
 body.dark-mode .box{background:#111!important;border-color:#333;color:#fff!important}
@@ -70,7 +71,7 @@ body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:#1
 </div></div>
 
 <div class="footer"><p><b>Dar Al-Quran Academy</b> | info@daralquran.com | WhatsApp: 0321-1718781</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"></a>
 
 <script>
 function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark')}else{btn.innerText='● Dark';localStorage.setItem('theme','light')}}
