@@ -9,6 +9,8 @@
 if(localStorage.getItem('theme')=='dark'){ document.documentElement.classList.add('dark-mode'); }
 </script>
 <style>
+html,body{overflow-x:hidden!important;max-width:100%}
+.topbar .container>div:first-child{display:flex;flex-wrap:wrap;align-items:center}
 body{background:#FAF7F0; font-family:Arial; overflow-x:hidden; color:#1a1a1a;}
 .topbar{background:#111111; color:white; padding:12px 0; position:sticky; top:0; z-index:100;}
 .topbar a{color:white; text-decoration:none; margin-right:18px; font-weight:bold; font-size:14px;}
@@ -23,8 +25,8 @@ body{background:#FAF7F0; font-family:Arial; overflow-x:hidden; color:#1a1a1a;}
 .btn-white{background:#fff; color:#000; padding:12px 26px; border-radius:30px; text-decoration:none; font-weight:bold; display:inline-block;}
 .tag{font-size:11px; font-weight:800; padding:4px 10px; border-radius:20px; background:#FAF7F0; color:#111; border:1px solid #EDE6D9;}
 .footer{background:#111111; color:white; padding:30px 0; margin-top:40px; text-align:center; border-radius:28px 28px 0 0;}
-.whatsapp-float{position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:32px; text-decoration:none; box-shadow:0 5px 15px rgba(0,0,0,.3); z-index:999;}
-.whatsapp-float:hover{background:#1eb85a; color:white; transform:scale(1.1);}
+.whatsapp-float{position:fixed; bottom:20px; right:20px; width:60px; height:60px; z-index:999;}
+.whatsapp-float img{width:60px; height:60px;}
 .theme-btn{ background:white; color:black; border:none; padding:6px 14px; border-radius:20px; font-weight:800; cursor:pointer; font-size:14px; margin-left:2px; }
 html.dark-mode, html.dark-mode body{ background:#000000 !important; color:#fff !important; }
 body.dark-mode{ background:#000000 !important; color:#fff !important; }
@@ -60,7 +62,6 @@ body.dark-mode .book-help p{ color:#ccc !important; }
 <div class="col-md-4"><div class="card2"><span class="tag">AMBIYA</span><h5 class="mt-2">Qasas-ul-Ambiya</h5><p>Saare Nabiyon ke qissay.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Prophets_in_Islam" target="_blank">Read Now</a></div></div>
 <div class="col-md-4"><div class="card2"><span class="tag">SEERAT</span><h5 class="mt-2">The Sealed Nectar</h5><p>Ar-Raheeq Al-Makhtum - Seerat ki mashhoor kitab.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Ar-Raheeq_Al-Makhtum" target="_blank">Read Now</a></div></div>
 </div>
-
 <h3 class="mt-5" style="font-weight:900">Hadith & Fiqh Books</h3>
 <div class="row g-3 mt-1">
 <div class="col-md-3"><div class="card2"><span class="tag">HADITH</span><h5 class="mt-2">Sahih Bukhari</h5><p>Hadith ki sab se sahih kitab.</p><a class="btn-read" href="https://sunnah.com/bukhari" target="_blank">Read Now</a></div></div>
@@ -72,7 +73,6 @@ body.dark-mode .book-help p{ color:#ccc !important; }
 <div class="col-md-3"><div class="card2"><span class="tag">STUDY</span><h5 class="mt-2">World Religions</h5><p>Duniya ke mazahib ke baare me maloomat.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/World_religion" target="_blank">Read Now</a></div></div>
 <div class="col-md-3"><div class="card2"><span class="tag">DUAS</span><h5 class="mt-2">Fortress of the Muslim</h5><p>Hisnul Muslim - Daily Duas.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Fortress_of_the_Muslim" target="_blank">Read Now</a></div></div>
 </div>
-
 <h3 class="mt-5" style="font-weight:900">Nikah, Talaq & Family</h3>
 <div class="row g-3 mt-1">
 <div class="col-md-3"><div class="card2"><span class="tag">NIKAH</span><h5 class="mt-2">Nikah - Marriage in Islam</h5><p>Nikah ke ahkam, haqooq aur sunnat tareeqa.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Marriage_in_Islam" target="_blank">Read Now</a></div></div>
@@ -80,11 +80,10 @@ body.dark-mode .book-help p{ color:#ccc !important; }
 <div class="col-md-3"><div class="card2"><span class="tag">KUFU</span><h5 class="mt-2">Kufu - Compatibility</h5><p>Rishtay me barabari aur kufu ka matlab.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Kafa%27a" target="_blank">Read Now</a></div></div>
 <div class="col-md-3"><div class="card2"><span class="tag">FAMILY</span><h5 class="mt-2">Huqooq - Rights in Islam</h5><p>Maa Baap, Biwi, Bachon ke haqooq.</p><a class="btn-read" href="https://en.wikipedia.org/wiki/Islamic_family_law" target="_blank">Read Now</a></div></div>
 </div>
-
 <div class="book-help text-center mt-5 p-4" style="background:#fff;border:1px solid #EDE6D9;border-radius:16px"><h3 style="font-weight:900">Koi Book Chahiye?</h3><p style="color:#666">WhatsApp pe book ka naam bhejein, hum link bhej denge.</p><a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Book Chahiye" target="_blank" class="btn-read" style="max-width:300px;margin:auto">WhatsApp Pe Book Mangwayein</a></div>
 </div>
 <div class="footer"><p><b>Dar Al-Quran Academy</b> - Learn Quran Online</p><p>info@daralquran.com</p></div>
-<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank">💬</a>
+<a href="https://wa.me/923211718781?text=Assalam-o-Alaikum, Mujhe Admission Lena Hai" class="whatsapp-float" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"></a>
 <script>
 function toggleTheme(){var b=document.body,h=document.documentElement;b.classList.toggle('dark-mode');h.classList.toggle('dark-mode');var btn=document.getElementById('themeBtn');if(b.classList.contains('dark-mode')){btn.innerText='○ Light';localStorage.setItem('theme','dark');}else{btn.innerText='● Dark';localStorage.setItem('theme','light');}}
 if(localStorage.getItem('theme')=='dark'){document.body.classList.add('dark-mode');document.documentElement.classList.add('dark-mode');var tb=document.getElementById('themeBtn');if(tb)tb.innerText='○ Light';}
